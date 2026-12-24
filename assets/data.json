@@ -1,0 +1,27 @@
+{
+  "fenoles_ceco_heco": { "CECO": 66, "HECO": 449 },
+  "componentes": { "WK": 55, "CT": 3976, "CW": 130 },
+  "mezclas": [
+    { "mezcla": "WK", "CECO": 62, "HECO": 78 },
+    { "mezcla": "WK + CT", "CECO": 64, "HECO": 250 },
+    { "mezcla": "WK + CW", "CECO": 65, "HECO": 358 },
+    { "mezcla": "WK + CT + CW", "CECO": 66, "HECO": 449 }
+  ],
+  "segundo_estudio": [
+    { "aceite": "AVCC", "fenoles": 3.00, "flavonoides": 0 },
+    { "aceite": "AVCHM", "fenoles": 60.04, "flavonoides": 88.68 },
+    { "aceite": "AVCAP", "fenoles": 78.00, "flavonoides": 122.02 }
+  ],
+  "reduccion_fenoles": [
+    { "condicion": "80 °C 5 días AVCHM", "porcentaje": 53.29 },
+    { "condicion": "80 °C 5 días AVCAP", "porcentaje": 64.10 },
+    { "condicion": "100/120 °C 24 h AVCC", "porcentaje": 40 },
+    { "condicion": "100/120 °C 24 h AVCHM", "porcentaje": 47 },
+    { "condicion": "100/120 °C 24 h AVCAP", "porcentaje": 48 }
+  ],
+  "actividad_divulgativa": [
+    { "grupo": "HEVCO", "min": 80, "max": 87 },
+    { "grupo": "CEVCO", "min": 65, "max": 70 },
+    { "grupo": "CCO", "min": 35, "max": 45 }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Landing page estática, responsive y accesible para divulgar el ensayo homónimo. Separa visualmente **Evidencia**, **Matiz** y **Propaganda**, reúne 7 tablas y 5 gráficas, y no inventa datos ni afirmaciones médicas: todo el contenido se apoya en las fuentes [1], [2] y [3] citadas en el ensayo.
 
+**Sitio publicado:** https://avigailavila.github.io/landing-aceite-coco/
+
 **Autor:** Ing Avigail Avila B., Educador, Investigador y Analista de IA Aplicada.
 
 Documento fuente: *Ensayo sobre el aceite de coco* (no incluido en este repositorio).

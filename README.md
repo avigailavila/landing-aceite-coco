@@ -1,162 +1,182 @@
-# Aceite de coco: ciencia y no propaganda
+# Aceite de coco: cómo elegir con ciencia y no con propaganda
 
-Landing page estática, responsive y accesible para divulgar el ensayo homónimo. Separa visualmente **Evidencia**, **Matiz** y **Propaganda**, reúne 7 tablas y 5 gráficas, y no inventa datos ni afirmaciones médicas: todo el contenido se apoya en las fuentes [1], [2] y [3] citadas en el ensayo.
+Landing page estática, bilingüe (español / inglés) y accesible basada en el ensayo
+«Aceite de coco: cómo elegir con ciencia y no con propaganda», publicada bajo la
+marca **Coco con Ciencia**. No tiene paso de compilación ni dependencias externas
+en tiempo de ejecución: HTML, CSS, JavaScript y recursos locales.
 
 **Sitio publicado:** https://avigailavila.github.io/landing-aceite-coco/
 
 **Autor:** Ing Avigail Avila B., Educador, Investigador y Analista de IA Aplicada.
 
-Documento fuente: *Ensayo sobre el aceite de coco* (no incluido en este repositorio).
+> **Aviso:** este contenido es divulgativo; no sustituye consejo médico.
 
-## Cómo abrirla
+## Cómo verla en local
 
-La forma recomendada es servir la carpeta con un servidor local para que `fetch()` pueda leer `assets/data.json`:
+El sitio obtiene los datos de las gráficas desde `assets/data.json`, por lo que
+conviene servirlo con un servidor HTTP local (abrir el HTML con `file://` bloquea
+`fetch` y las gráficas muestran sus tablas alternativas):
 
 ```bash
-# Desde la raíz del proyecto:
+cd aceite-coco-landing
 python3 -m http.server 8000
-# Abrir http://localhost:8000
+# Abrir http://localhost:8000/
 ```
-
-También funciona al abrir `index.html` directamente (`file://`). En ese caso el navegador puede bloquear `fetch()`; `script.js` usa una copia incrustada equivalente de los datos y las gráficas siguen funcionando.
 
 ## Estructura
 
 ```text
-landing-aceite-coco/
-├── index.html
-├── styles.css
-├── script.js
-├── README.md
+aceite-coco-landing/
+├── index.html              # Documento único con las secciones, tablas y gráficas
+├── styles.css              # Sistema de diseño, componentes, responsive e impresión
+├── script.js               # Idioma, menú móvil, progreso, scrollspy y Chart.js
+├── README.md               # Este archivo
 └── assets/
-    ├── data.json
-    ├── img/
-    │   ├── hero-coconut-palms.jpg
-    │   ├── coconut-milk.jpg
-    │   ├── coconut-oil-extraction.jpg
-    │   ├── coconut-testa.jpg
-    │   ├── coconut-oil-jar.jpg
-    │   ├── lab-antioxidantes.jpg
-    │   └── favicon.svg
+    ├── data.json           # Datos numéricos de las gráficas 1–5
+    ├── i18n-es.js          # Diccionario español (window.I18N_ES)
+    ├── i18n-en.js          # Diccionario inglés (window.I18N_EN)
+    ├── fonts/              # Fraunces (normal e itálica) y Manrope, autoalojadas
+    ├── img/                # Fotografías WebP optimizadas y favicon SVG
     └── vendor/
-        └── chart.umd.min.js
+        └── chart.umd.min.js # Chart.js 4.4.7 (MIT)
 ```
 
-### Paleta y fondo
+## Secciones de la página
 
-Los fondos claros usan tonos mostaza tenue (`--fondo-mostaza: #F4E5B2` y `--fondo-mostaza-claro: #FAF1D7`) para reducir el brillo de las zonas blancas. Los colores de marca de la paleta original se mantienen en encabezados, etiquetas, botones y gráficas; las tarjetas y tablas conservan fondos claros para la lectura.
+1. Portada (hero)
+2. Introducción: qué es el aceite de coco y por qué hay tanta propaganda
+3. Tipos de aceite (virgen, extra virgen, RBD, MCT, hidrogenado…)
+4. El debate del calor: CECO vs HECO
+5. La testa del coco
+6. Segundo estudio: aceites artesanales frente a comercial
+7. Antioxidantes: evidencia, matices y promesas
+8. Fuentes y propaganda (incluye la tabla 8, ranking jerárquico)
+9. Recomendaciones
+10. Conclusión
+11. Referencias y nota metodológica
+12. Pie de página con aviso importante y créditos
 
-## Secciones de la landing
+## Tablas y gráficas
 
-1. Hero: título, subtítulo, imagen de coco/palma y botón «Leer con criterio».
-2. Introducción: qué es el aceite de coco y por qué hay tanta propaganda.
-3. Tipos de aceite: RBD, hidrogenado, MCT/líquido, virgen y «extra virgen», con tarjetas y etiquetas de lectura crítica.
-4. El debate del calor: CECO vs HECO, tabla y gráfica de fenoles.
-5. La testa del coco: explicación sencilla, tabla de componentes, tabla de mezclas y gráfica logarítmica.
-6. El segundo estudio: fenoles, flavonoides, reducción por calentamiento, ácidos grasos e índice de peróxidos.
-7. Antioxidantes: qué son, qué se ha medido y qué no está demostrado.
-8. Fuentes y propaganda: cómo leer un documento promocional y balance crítico de [3].
-9. Recomendaciones prácticas.
-10. Conclusión.
-11. Referencias y nota metodológica.
-12. Footer con el disclaimer «Este contenido es divulgativo; no sustituye consejo médico.»
+- **8 tablas principales** (tablas 1–8). La **tabla 8** es una tabla vertical
+  jerárquica de tipos de aceite de coco (puesto 1 = mejor, puesto 7 = peor) con
+  puntuación 0–10, veredicto, forma de extracción, calor, refinado, ácido láurico
+  y una columna de «lectura crítica». **Procede del documento divulgativo y
+  promocional CoconutOil.com [3]**: la puntuación es suya y no constituye
+  evidencia clínica. La tabla lo indica en su título, introducción y nota.
+- **5 gráficas** con Chart.js (vendorizado): fenoles CECO vs HECO, fenoles por
+  componente en escala logarítmica, fenoles en el segundo estudio, reducción de
+  fenoles por calentamiento y rangos de actividad antioxidante citados en [3].
+- **Tablas alternativas**: cada gráfica incluye una tabla HTML equivalente en
+  `[data-chart-fallback]`. Sin JavaScript se muestran las tablas estáticas en
+  español; con JavaScript se reconstruyen localizadas y solo se muestran si
+  Chart.js no está disponible, falla o no se pueden cargar los datos.
+- La gráfica 4 no inventa el dato de AVCC a 80 °C: el estudio [2] no lo reporta y
+  se muestra como «No reportado» / «Not reported».
+- La gráfica 5 usa rangos mín–máx (barras flotantes) sobre 0–100 % y advierte que
+  el dato es divulgativo, citado en [3], no un ensayo clínico.
 
-## Datos, tablas y gráficas
+### Datos (`assets/data.json`)
 
-- `assets/data.json` contiene el JSON base usado por `script.js` para las 5 gráficas.
-- Las tablas 1–6 y la tabla 7 están renderizadas como HTML semántico con `<caption>`, `<thead>`, `<tbody>`, `<tfoot>` y cabeceras con `scope`.
-- La tabla 7 conserva la numeración del encargo y aparece en la sección de tipos por afinidad temática; las tablas 1–6 se presentan después.
-- Cada gráfica tiene `aria-label`, descripción textual, una tabla de datos desplegable y un aviso de respaldo. Si Chart.js no carga, `script.js` muestra las tablas y oculta el lienzo.
-- La gráfica 5 usa las cifras que el documento divulgativo [3] atribuye a un estudio; está marcada como dato divulgativo y no como ensayo clínico.
-- No se recalcularon los valores. Los porcentajes de la gráfica 4 y los rangos de la gráfica 5 se presentan tal como se recogen en los datos de la landing.
+Conserva las claves `fenoles_ceco_heco`, `componentes`, `mezclas`,
+`segundo_estudio`, `reduccion_fenoles` y `actividad_divulgativa` (además de
+`perfil_acidos_grasos`, `indice_peroxidos` y `limite_codex_peroxidos`).
+Los valores de las gráficas se leen de este archivo; no hay cifras duplicadas
+en el HTML ni en `script.js`.
 
-Si editas `assets/data.json`, actualiza también la constante `DATOS_RESPALDO` de `script.js` y, cuando corresponda, las tablas estáticas de `index.html` para que la página siga siendo coherente sin servidor y con fallback de Chart.js.
+## Internacionalización
 
-### Fuentes
-
-1. Seneviratne, K. N., Hapuarachchi, C. D., & Ekanayake, S. (2009). *Comparison of the phenolic-dependent antioxidant properties of coconut oil extracted under cold and hot conditions.* **Food Chemistry**, 114, 1444–1449. https://www.sciencedirect.com/science/article/pii/S0308814608013745 (DOI: https://doi.org/10.1016/j.foodchem.2008.11.038)
-2. Elodio-Policarpo, F., Peñaloza-Herrera, B., Maldonado-Astudillo, Y. I., Jiménez-Hernández, J., Flores-Casamayor, V., Arámbula-Villa, G., & Salazar, R. (2019). *Estabilidad térmica de aceite virgen de coco obtenido de dos cultivares crecidos en Guerrero, México.* **Rev. Fitotec. Mex.**, 42(2), 101–109. https://revfitotecnia.mx/index.php/RFM/article/view/28 (DOI: https://doi.org/10.35196/rfm.2019.2.101-109)
-3. CoconutOil.com. (2014). *¿Qué tipo de aceite de coco es el mejor? ¿Cómo escoger el aceite de coco?* https://coconutoil.com/que-tipo-de-aceite-de-coco-es-el-mejor-como-escoger-el-aceite-de-coco/
-
-**Nota:** [1] es la fuente directa para CECO vs HECO. [2] es evidencia complementaria sobre estabilidad térmica y efecto del calentamiento en aceites ya elaborados; no debe citarse como si comparara directamente CECO vs HECO. [3] es un documento divulgativo con sesgo promocional y se usa solo para describir tipos de mercado y mitos, no como evidencia clínica.
-
-## Imágenes y créditos
-
-Todas las fotografías tienen licencia libre. Se usan como recurso ilustrativo; el recorte visual se hace con CSS (`object-fit: cover`) sin modificar el archivo. Las imágenes de Wikimedia Commons se descargaron a 1280 px de ancho.
-
-| Archivo | Título original | Autor | Licencia | Fuente |
-|---|---|---|---|---|
-| `hero-coconut-palms.jpg` | Corong Corong Beach, Coconut palm trees, El Nido, Palawan Island, Philippines | Vyacheslav Argenberg | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corong_Corong_Beach,_Coconut_palm_trees,_El_Nido,_Palawan_Island,_Philippines.jpg) |
-| `coconut-testa.jpg` | Copra full | Rajesh dangi at English Wikipedia | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Copra_full.JPG) |
-| `coconut-oil-jar.jpg` | Oil Coconut | Dana Tentis | CC0 1.0 | [StockSnap](https://stocksnap.io/photo/oil-coconut-QYF5HNIQ7Z) |
-| `coconut-milk.jpg` | Benefits of Coconut Milk | John Revo Puno | CC BY 2.0 | [Flickr](https://www.flickr.com/photos/80081066@N08/8288386803) |
-| `coconut-oil-extraction.jpg` | Coconut Oil Machine | Tracy Hunter | CC BY 2.0 | [Flickr](https://www.flickr.com/photos/11121785@N00/2564984283) |
-| `lab-antioxidantes.jpg` | Test tubes and other recipients in chemistry lab | Horia Varlan | CC BY 2.0 | [Flickr](https://www.flickr.com/photos/10361931@N06/4273968004) |
-
-Licencias: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-
-`favicon.svg` es una marca gráfica propia derivada del motivo del coco de la página; no proviene de terceros.
-
-La imagen de la testa (`coconut-testa.jpg`) muestra la capa marrón que cubre la pulpa seca (copra); no es la cáscara dura. La sección de RBD conserva la imagen del frasco de aceite para no repetir la misma fotografía.
-
-No se usaron imágenes con marcas comerciales. La fotografía de extracción artesanal ilustra el proceso y no representa literalmente el montaje del estudio [2].
-
-## Librería de gráficas
-
-Se incluye Chart.js 4.4.1 en local (`assets/vendor/chart.umd.min.js`) para que la página no dependa de una CDN.
-
-Chart.js — https://www.chartjs.org/ — MIT License.
-
-```text
-Copyright (c) 2014-2024 Chart.js Contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+- Idioma por defecto: **español** (`<html lang="es">`).
+- El selector ES / EN cambia todo el contenido sin recargar: textos, títulos,
+  descripciones, `aria-label`, `alt`, metadatos, leyendas, tooltips de las
+  gráficas y tablas alternativas.
+- La preferencia se guarda en `localStorage` bajo la clave `preferred-lang`.
+- Los textos visibles están en `assets/i18n-es.js` y `assets/i18n-en.js` con las
+  mismas claves. En el HTML se aplican con `data-i18n`, `data-i18n-aria-label`,
+  `data-i18n-alt` y `data-i18n-content`; `script.js` usa `textContent` y
+  `setAttribute`, nunca `innerHTML`.
+- Al cambiar de idioma se destruyen y vuelven a crear las cinco gráficas con los
+  textos y formatos numéricos del idioma activo (`3,00` en español; `3.00` en
+  inglés), y se anuncian el cambio en la región viva `#lang-live`.
 
 ## Accesibilidad
 
-- HTML semántico con un único `<h1>`, jerarquía de encabezados y regiones `header`, `main`, `section` y `footer`.
-- Enlace «Saltar al contenido principal».
-- Foco visible con `:focus-visible`.
-- Menú móvil con `aria-expanded`, `aria-controls` y cierre con Escape.
-- Gráficas con `role="img"`, `aria-label` y descripción textual; tablas de respaldo desplegables.
-- Tablas con `<caption>`, cabeceras `scope` y contenedores desplazables etiquetados.
-- Contraste AA comprobado para los textos principales; el dorado se usa como acento, no como texto pequeño sobre blanco.
-- Respeto de `prefers-reduced-motion` y estilos de impresión.
-- Imágenes con `alt` descriptivo, `width` y `height`, y carga diferida fuera del hero.
+- HTML semántico con `<main>`, secciones con `aria-labelledby`, tablas con
+  `<caption>`, `scope` y regiones desplazables enfocables.
+- Enlace «Saltar al contenido principal», foco visible, menú móvil con
+  `aria-expanded` que se cierra con `Escape` o clic fuera, y barra de progreso
+  de lectura.
+- Gráficas con `role="img"`, `aria-label` traducido y descripción asociada;
+  tabla alternativa como respaldo.
+- Superficies claras en tonos marfil y mostaza muy tenues (`#F3ECD9`, `#F7F1E0`,
+  `#F8F3E4`) para atenuar el brillo de las secciones y tarjetas sin perder contraste.
+- Contraste verificado para los pares de texto principales (WCAG AA); se respeta
+  `prefers-reduced-motion` (animaciones y scroll suave desactivados) y se
+  incluyen estilos para `forced-colors` e impresión.
+- El menú principal incluye un acceso directo a «Referencias y nota metodológica»
+  y destaca «Recomendaciones» como pastilla verde ovalada.
 
-## Comprobaciones realizadas
+## Imágenes y créditos
 
-- Carga y renderizado en Chromium headless a 1440, 1280, 1171, 1170, 1024, 768, 390 y 320 px, sin desbordamiento horizontal.
-- El menú de escritorio se colapsa a hamburguesa por debajo de 1171 px; a partir de 1171 px los 9 ítems, incluido «Referencias y nota metodológica», caben en una fila.
-- El menú móvil incluye «Referencias y nota metodológica» y se vuelve desplazable verticalmente en pantallas bajas (comprobado a 320 × 568 px).
-- Las 5 gráficas se dibujan correctamente con Chart.js y los datos de `assets/data.json`.
-- Al bloquear `chart.umd.min.js`, las 5 tarjetas de gráfica muestran el aviso de respaldo y abren sus tablas de datos.
-- Al abrir `index.html` con `file://`, las gráficas siguen funcionando con la copia incrustada de los datos.
-- Auditoría automática con axe-core 4.10.2: 0 violaciones. Las comprobaciones de contraste marcadas como incompletas corresponden a textos sobre fondos con gradiente y se revisaron manualmente.
-- Sin errores de consola ni peticiones locales rotas en la carga final.
-- Enlaces de [1] y [2] verificados contra la página del artículo en ScienceDirect y la Revista Fitotecnia Mexicana; los DOI se incluyen como enlaces de respaldo.
+Todas las imágenes están en `assets/img/` en formato WebP, con nombre descriptivo,
+dimensiones declaradas y texto alternativo traducido. La fotografía de portada es
+una imagen propia («Playa de Carúpano, Estado Sucre, Venezuela», fuente: el autor);
+el resto son fotografías libres de Wikimedia Commons. Los pies de foto en la página
+y esta tabla recogen autor, licencia y origen.
 
-## Limitaciones
+| Archivo | Autor | Licencia | Origen |
+|---------|-------|----------|--------|
+| `hero-playa-carupano.webp` | El autor (fotografía propia) | Uso autorizado por el autor | Playa de Carúpano, Estado Sucre, Venezuela (`playa-carupano-vertical-2.jpg`, 1005×1665) |
+| `coconut-oil-jar.webp` | greek food ta mystika | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coconut-oil-on-wooden-spoon.jpg) |
+| `copra-drying.webp` | Peter Davis / AusAID | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coconuts_drying_before_being_processed_into_copra,_Polomuhu_village,_Central_Province,_Solomon_Islands_2004._Photo-_Peter_Davis_-_AusAID_(10687170956).jpg) |
+| `coconut-milk-artisanal.webp` | Peace Corps | Dominio público | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Making_of_Coconut_Milk.jpg) |
+| `coconut-testa.webp` | Rajesh dangi (English Wikipedia) | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Copra_full.JPG) |
+| `lab-antioxidants.webp` | SozvezdieL | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AA09007.jpg) |
 
-- Es una landing divulgativa: no es un ensayo clínico ni sustituye consejo médico.
-- Las conclusiones sobre antioxidantes se basan en marcadores de laboratorio y en un ensayo en ratas descrito en [1]; no en resultados clínicos en humanos.
-- Los datos de [2] son evidencia complementaria y no una comparación CECO/HECO.
-- Las cifras de la gráfica 5 son divulgativas y provienen de cómo [3] cita un estudio; no deben presentarse como ensayo clínico.
-- El contenido debe citarse junto con las fuentes originales [1]–[3].
+Notas:
+
+- `coconut-testa.webp` muestra la capa marrón que cubre la pulpa seca (copra);
+  no es la cáscara dura. Es la imagen que ilustra la sección de la testa.
+- `lab-antioxidants.webp` es una imagen genérica de laboratorio (una plántula en
+  un tubo de ensayo). Es ilustrativa: no muestra aceite de coco ni un ensayo de
+  antioxidantes, y la página no afirma lo contrario.
+- No se usan logotipos ni marcas comerciales.
+- `favicon.svg` es un icono vectorial propio.
+
+## Tipografías y librerías
+
+- **Fraunces** (normal e itálica) y **Manrope**: autoalojadas en
+  `assets/fonts/` en formato WOFF2, licencia SIL Open Font License 1.1.
+- **Chart.js 4.4.7**: copia local en `assets/vendor/chart.umd.min.js`, licencia
+  MIT. No se carga nada desde CDN.
+
+## Fuentes del ensayo
+
+- **[1]** Seneviratne, K. N., Hapuarachchi, C. D. y Ekanayake, S. (2009).
+  «Comparison of the phenolic-dependent antioxidant properties of coconut oil
+  extracted under cold and hot conditions». *Food Chemistry*, 114, 1444–1449.
+  https://www.sciencedirect.com/science/article/pii/S0308814608013745
+  (DOI: https://doi.org/10.1016/j.foodchem.2008.11.038)
+- **[2]** Elodio-Policarpo, F., Peñaloza-Herrera, B., Maldonado-Astudillo, Y. I.,
+  Jiménez-Hernández, J., Flores-Casamayor, V., Arámbula-Villa, G. y Salazar, R.
+  (2019). «Estabilidad térmica de aceite virgen de coco obtenido de dos cultivares
+  crecidos en Guerrero, México». *Rev. Fitotec. Mex.*, 42(2), 101–109.
+  https://revfitotecnia.mx/index.php/RFM/article/view/28
+  (DOI: https://doi.org/10.35196/rfm.2019.2.101-109)
+- **[3]** CoconutOil.com (2014). «Qué tipo de aceite de coco es el mejor: cómo
+  escoger el aceite de coco».
+  https://coconutoil.com/que-tipo-de-aceite-de-coco-es-el-mejor-como-escoger-el-aceite-de-coco/
+  Fuente divulgativa y promocional: se usa solo para tipos de aceite en el
+  mercado, mitos, la gráfica 5 y la tabla 8 (ranking), siempre señalando su
+  sesgo y sin presentarla como evidencia clínica.
+
+## Nota metodológica
+
+Las gráficas 1–4 y las tablas 1–6 provienen de los estudios [1] y [2]. La
+gráfica 5 y la tabla 8 provienen del documento divulgativo [3] y se marcan como
+tales. El ranking de la tabla 8 ordena tipos de aceite según la puntuación 0–10
+de [3]; la columna «Lectura crítica» contrasta cada puesto con la evidencia
+disponible (por ejemplo, que el calor durante la extracción aumente los fenoles
+según [1], que «virgen» no tenga una certificación única o que la hidrogenación
+genere grasas trans). Ninguna tabla ni gráfica de esta página constituye una
+recomendación clínica individual.

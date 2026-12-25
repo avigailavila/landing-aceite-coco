@@ -3,965 +3,1565 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aceite de coco: ciencia y no propaganda | Coco con Ciencia</title>
-  <meta name="description" content="Landing divulgativa del ensayo «Aceite de coco: cómo elegir con ciencia y no con propaganda». Tipos de aceite, debate CECO vs HECO, testa, antioxidantes, fuentes y recomendaciones basadas en evidencia.">
+  <title data-i18n="meta.title">Aceite de coco: cómo elegir con ciencia y no con propaganda</title>
+  <meta name="description" content="Ensayo visual sobre aceite de coco: qué dice la evidencia sobre CECO, HECO, la testa, los antioxidantes y las etiquetas «virgen» o «extra virgen»." data-i18n-content="meta.description">
   <meta name="author" content="Ing Avigail Avila B., Educador, Investigador y Analista de IA Aplicada">
   <meta name="theme-color" content="#1B5E20">
-  <meta property="og:title" content="Aceite de coco: ciencia y no propaganda">
-  <meta property="og:description" content="Lo que la evidencia respalda, lo que conviene matizar y lo que es estrategia de venta.">
+  <meta name="color-scheme" content="light">
   <meta property="og:type" content="article">
+  <meta property="og:title" content="Aceite de coco: cómo elegir con ciencia y no con propaganda" data-i18n-content="meta.title">
+  <meta property="og:description" content="Qué dice la evidencia sobre el aceite de coco y cómo distinguirla de la propaganda." data-i18n-content="meta.ogDescription">
+  <meta property="og:locale" content="es_ES" data-i18n-content="meta.locale">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-  <link rel="preload" as="image" href="assets/img/hero-coconut-palms.jpg" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script defer src="assets/vendor/chart.umd.min.js"></script>
-  <script defer src="script.js"></script>
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="assets/i18n-es.js" defer></script>
+  <script src="assets/i18n-en.js" defer></script>
+  <script src="script.js" defer></script>
+  <noscript>
+    <style>
+      .chart-stage { display: none !important; }
+      @media (max-width: 1080px) {
+        .menu-toggle { display: none !important; }
+        .site-header__inner { flex-wrap: wrap; row-gap: 0.35rem; padding-bottom: 0.6rem; }
+        .primary-nav {
+          position: static !important;
+          display: block !important;
+          flex-basis: 100%;
+          max-height: none !important;
+          padding: 0 !important;
+          border: 0 !important;
+          background: transparent !important;
+          box-shadow: none !important;
+          animation: none !important;
+        }
+        .nav-list { flex-direction: row !important; flex-wrap: wrap; }
+        .nav-link { padding: 0.35rem 0.5rem; font-size: 0.82rem; }
+      }
+    </style>
+  </noscript>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
-  <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  <a class="skip-link" href="#contenido-principal" data-i18n="ui.skipLink">Saltar al contenido principal</a>
+
+  <!-- Sprite de iconos SVG (decorativos, se referencian con <use>) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7Zm14 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-1 3-3 4-4 6-1-1-1-3-1-4-2 2-5 5-5 9 0 4 3 6 7 6Z"/><path d="M12 22c-2 0-3.5-1.6-3.5-3.6 0-2 1.8-3 2.5-5 .8 1.7 3 2.6 3 5 0 2-1 3.6-2 3.6Z"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S5.5 9.6 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 9.6 12 2.7 12 2.7Z"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21c0-9 5-15 15-16 0 10-5 15-13 15"/><path d="M5 21c2-5 5-8 9-10"/></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 0 2 2h14"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M9.6 5C6 6.6 3.5 9.9 3.5 14.2c0 2.8 1.7 4.8 4.1 4.8 2.1 0 3.7-1.6 3.7-3.7 0-2-1.4-3.4-3.2-3.4-.4 0-.8.1-1 .2.4-1.6 1.8-3 3.7-4L9.6 5Zm10 0c-3.6 1.6-6.1 4.9-6.1 9.2 0 2.8 1.7 4.8 4.1 4.8 2.1 0 3.7-1.6 3.7-3.7 0-2-1.4-3.4-3.2-3.4-.4 0-.8.1-1 .2.4-1.6 1.8-3 3.7-4L19.6 5Z"/></symbol>
+    </defs>
+  </svg>
 
   <header class="site-header" id="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#inicio" aria-label="Coco con Ciencia, volver al inicio">
-        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <circle cx="24" cy="24" r="23" fill="#1B5E20"/>
-          <path d="M10 27c0-8.5 6.3-15 14-15s14 6.5 14 15c0 1.7-1.3 3-3 3H13c-1.7 0-3-1.3-3-3Z" fill="#FAF7F2"/>
-          <path d="M10 27c0 1.7 1.3 3 3 3h22c1.7 0 3-1.3 3-3" fill="none" stroke="#5D4037" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M25 12c2.8-4.2 7.6-5.6 11.6-4.2-3 .9-5 3.1-6.2 6.3" fill="#4CAF50"/>
-        </svg>
-        <span class="brand-text">Coco <span class="brand-accent">con</span> Ciencia</span>
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Coco con Ciencia — ir al inicio" data-i18n-aria-label="ui.brandAria">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" width="44" height="44">
+            <circle cx="22" cy="25" r="15" fill="#5D4037"/>
+            <circle cx="22" cy="25" r="11.5" fill="#FAF7F2"/>
+            <circle cx="18" cy="22" r="1.6" fill="#E6C15A"/>
+            <circle cx="26" cy="22" r="1.3" fill="#E6C15A"/>
+            <path d="M23 11c2.2-5.2 7.5-7.2 12.5-5.4-1.8 5.5-7 8-12.5 5.4Z" fill="#2E7D32"/>
+            <path d="M23 11c.6-2.5 2.5-4.7 5.2-5.8" fill="none" stroke="#FAF7F2" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name" data-i18n="ui.brandName">Coco con Ciencia</span>
+          <span class="brand__tag" data-i18n="ui.brandTag">Con evidencia</span>
+        </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
-        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="nav-toggle__label">Menú</span>
-      </button>
-
-      <nav class="site-nav" id="nav-principal" aria-label="Navegación principal">
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal" data-i18n-aria-label="ui.navAria">
         <ul class="nav-list">
-          <li><a href="#introduccion">Introducción</a></li>
-          <li><a href="#tipos">Tipos</a></li>
-          <li><a href="#calor">Calor</a></li>
-          <li><a href="#testa">Testa</a></li>
-          <li><a href="#segundo-estudio">Estudios</a></li>
-          <li><a href="#antioxidantes">Antioxidantes</a></li>
-          <li><a href="#fuentes">Fuentes</a></li>
-          <li><a class="nav-cta" href="#recomendaciones">Recomendaciones</a></li>
-          <li><a href="#referencias">Referencias y nota metodológica</a></li>
+          <li><a class="nav-link" href="#introduccion" data-i18n="nav.intro">Introducción</a></li>
+          <li><a class="nav-link" href="#tipos" data-i18n="nav.tipos">Tipos</a></li>
+          <li><a class="nav-link" href="#calor" data-i18n="nav.calor">El calor</a></li>
+          <li><a class="nav-link" href="#testa" data-i18n="nav.testa">La testa</a></li>
+          <li><a class="nav-link" href="#segundo-estudio" data-i18n="nav.estudio">Segundo estudio</a></li>
+          <li><a class="nav-link" href="#referencias" data-i18n="nav.refsFull">Referencias y nota metodológica</a></li>
+          <li><a class="nav-link nav-link--pill" href="#recomendaciones" data-i18n="nav.reco">Recomendaciones</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Seleccionar idioma" data-i18n-aria-label="ui.langGroup">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true" aria-label="Cambiar idioma a español" data-i18n-aria-label="ui.langEsAria" lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="Cambiar idioma a inglés" data-i18n-aria-label="ui.langEnAria" lang="en">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú de navegación" data-i18n-aria-label="ui.menuOpen">
+          <svg class="icon menu-toggle__open" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon menu-toggle__close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
     </div>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
   </header>
 
-  <main id="contenido">
+  <div class="visually-hidden" id="lang-live" aria-live="polite" aria-atomic="true"></div>
+  <main id="contenido-principal" tabindex="-1">
+
+    <!-- ===================== HERO ===================== -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow eyebrow--light">Ensayo · Lectura crítica</p>
-          <h1 id="hero-title">Aceite de coco: <span class="text-gold">ciencia</span> y no propaganda</h1>
-          <p class="hero-lead">Un recorrido por lo que la evidencia respalda, lo que conviene matizar y lo que es estrategia de venta. Para elegir con criterio, no con fe.</p>
-          <p class="hero-byline">Autor: <strong>Ing Avigail Avila B.</strong>, Educador, Investigador y Analista de IA Aplicada</p>
-          <div class="hero-actions">
-            <a class="btn btn--primary" href="#introduccion">Leer con criterio <span aria-hidden="true">→</span></a>
-            <a class="btn btn--ghost" href="#calor">Ver el debate del calor</a>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Ensayo visual · Ciencia de alimentos</span>
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__title-line" data-i18n="hero.title1">Aceite de coco:</span>
+            <em class="hero__title-em" data-i18n="hero.title2">cómo elegir con ciencia</em>
+            <span class="hero__title-line hero__title-line--last"><span data-i18n="hero.titleAnd">y no con</span> <em class="hero__title-em" data-i18n="hero.title3">propaganda.</em></span>
+          </h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">Un ensayo para aclarar conceptos, despejar dudas y decidir con criterio.</p>
+          <p class="hero__lead" data-i18n="hero.lead">Se vende como superalimento, como remedio casero y como símbolo de vida saludable. Aquí separamos lo que la evidencia respalda de lo que es estrategia de venta.</p>
+          <p class="hero__byline"><span data-i18n="author.label">Autor:</span> <strong data-i18n="author.name">Ing Avigail Avila B.</strong>, <span data-i18n="author.role">Educador, Investigador y Analista de IA Aplicada.</span></p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#introduccion">
+              <span data-i18n="hero.ctaPrimary">Leer con criterio</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="#recomendaciones">
+              <span data-i18n="hero.ctaSecondary">Ver recomendaciones</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
           </div>
-          <ul class="hero-meta" aria-label="Datos del ensayo">
-            <li><strong>3</strong> fuentes</li>
-            <li><strong>7</strong> tablas de datos</li>
-            <li><strong>5</strong> gráficas</li>
-          </ul>
+          <dl class="hero__facts">
+            <div class="hero__fact">
+              <dt data-i18n="hero.fact1Label">Fuentes</dt>
+              <dd data-i18n="hero.fact1Value">2 estudios + 1 documento divulgativo</dd>
+            </div>
+            <div class="hero__fact">
+              <dt data-i18n="hero.fact2Label">En cifras</dt>
+              <dd data-i18n="hero.fact2Value">8 tablas · 5 gráficas</dd>
+            </div>
+            <div class="hero__fact">
+              <dt data-i18n="hero.fact3Label">Idiomas</dt>
+              <dd data-i18n="hero.fact3Value">Español · English</dd>
+            </div>
+          </dl>
         </div>
-        <figure class="hero-media">
-          <img src="assets/img/hero-coconut-palms.jpg" width="1280" height="960" alt="Palmeras de coco inclinadas sobre una playa de arena blanca en El Nido, Palawan, Filipinas." fetchpriority="high" decoding="async">
-          <figcaption>Palmeras de coco en El Nido, Filipinas. Foto: Vyacheslav Argenberg · CC BY 4.0.</figcaption>
-        </figure>
+
+        <div class="hero__visual">
+          <figure class="hero__figure">
+            <img class="hero__img" src="assets/img/hero-playa-carupano.webp" width="1005" height="1665" alt="Palmeras de coco inclinadas sobre una playa de arena blanca bajo un cielo azul con nubes" data-i18n-alt="hero.imgAlt" fetchpriority="high" decoding="async">
+            <figcaption class="hero__credit">
+              <span data-i18n="hero.creditPlace">Playa de Carúpano, Estado Sucre, Venezuela</span>
+              <span aria-hidden="true">·</span>
+              <span data-i18n="hero.creditBy">Fuente:</span>
+              <span data-i18n="hero.creditAuthor">El autor</span>
+            </figcaption>
+          </figure>
+          <div class="seal" aria-hidden="true">
+            <svg class="seal__icon"><use href="#i-leaf"></use></svg>
+            <span class="seal__top" data-i18n="hero.sealTop">Comida</span>
+            <span class="seal__bottom" data-i18n="hero.sealBottom">no medicina</span>
+          </div>
+          <aside class="hero__stat" aria-label="Hallazgo clave" data-i18n-aria-label="hero.statAria">
+            <span class="hero__stat-label" data-i18n="hero.statLabel">Hallazgo clave</span>
+            <strong class="hero__stat-number" data-i18n="hero.statNumber">≈ 6,8×</strong>
+            <span class="hero__stat-text" data-i18n="hero.statText">más fenoles en HECO que en CECO en la mezcla completa [1]</span>
+          </aside>
+        </div>
       </div>
+      <a class="hero__scroll" href="#introduccion">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+        <span data-i18n="hero.scroll">Desliza para leer la etiqueta</span>
+      </a>
+      <div class="hero__leaf hero__leaf--one" aria-hidden="true"></div>
+      <div class="hero__leaf hero__leaf--two" aria-hidden="true"></div>
     </section>
 
-    <noscript>
-      <div class="wrap noscript-note">
-        <p><strong>Aviso:</strong> las gráficas interactivas están desactivadas porque JavaScript no está disponible. Los datos siguen disponibles en las tablas de cada sección y en las tablas desplegables de cada gráfica.</p>
-      </div>
-    </noscript>
-
-    <section class="section section--cream" id="introduccion" aria-labelledby="intro-title">
-      <div class="wrap">
+    <!-- ===================== 01 INTRODUCCIÓN ===================== -->
+    <section class="section section--intro" id="introduccion" aria-labelledby="intro-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">01 · Lo básico</p>
-          <h2 id="intro-title">¿Qué es el aceite de coco y por qué hay tanta propaganda?</h2>
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">01</span><span data-i18n="intro.kicker">Introducción</span></p>
+            <h2 class="section-title" id="intro-title" data-i18n="intro.title">Qué es el aceite de coco y por qué hay tanta propaganda</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="intro.lead">El aceite de coco se ha convertido en un producto estrella. En las etiquetas aparecen palabras que suenan bien: «virgen», «extra virgen», «prensado en frío», «crudo», «orgánico», «molienda húmeda». Pero no todo lo que suena bien tiene respaldo científico. Y no todo lo que se dice en contra tiene fundamento.</p>
+          </div>
         </header>
 
         <div class="intro-grid">
-          <div class="prose">
-            <p class="lead">El aceite de coco se ha convertido en un producto estrella: superalimento, remedio casero y símbolo de vida saludable. En las etiquetas aparecen palabras que suenan bien: «virgen», «extra virgen», «prensado en frío», «crudo», «orgánico», «molienda húmeda». Pero no todo lo que suena bien tiene respaldo científico. Y no todo lo que se dice en contra tiene fundamento.</p>
-            <p>El aceite se extrae de la pulpa blanca del coco. Es rico en <strong>ácidos grasos saturados de cadena media</strong>, especialmente en <strong>ácido láurico</strong>, su componente más característico. Esa composición lo hace relativamente estable al calor y sólido a temperatura ambiente fresca.</p>
-            <p>Eso es un hecho químico. Lo que varía enormemente es <strong>cómo se extrae</strong> y <strong>qué se le hace después</strong>. Ahí nacen las diferencias entre tipos de aceite y ahí también entran los trucos de marketing.</p>
-            <p>Este ensayo separa dos cosas que suelen mezclarse: <strong>lo que la evidencia respalda</strong> y <strong>lo que es estrategia de venta</strong>. La idea no es desconfiar de todo, sino aprender a leer.</p>
-            <blockquote class="thesis">
-              <p>Elegir bien no es un acto de fe: es una decisión informada.</p>
+          <div class="intro-copy">
+            <p class="prose prose--large" data-i18n="intro.p1">Este ensayo separa dos cosas que suelen mezclarse: lo que la evidencia respalda y lo que es estrategia de venta. La idea no es desconfiar de todo, sino aprender a leer. Porque elegir bien no es un acto de fe: es una decisión informada.</p>
+
+            <div class="chemistry-card">
+              <div class="chemistry-card__art" aria-hidden="true">
+                <svg viewBox="0 0 280 92" role="presentation">
+                  <path d="M20 46h28l10-14 12 28 12-28 12 28 12-28 12 28 12-28 12 28 12-28 12 28 12-14h26" fill="none" stroke="#2E7D32" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="20" cy="46" r="8" fill="#E6C15A" stroke="#5D4037" stroke-width="2.5"/>
+                  <circle cx="260" cy="46" r="7" fill="#2E7D32"/>
+                  <circle cx="246" cy="32" r="4" fill="#5D4037"/>
+                  <circle cx="246" cy="60" r="4" fill="#5D4037"/>
+                  <text x="22" y="80" font-family="Manrope, sans-serif" font-size="11" font-weight="700" fill="#5D4037">C12:0</text>
+                </svg>
+              </div>
+              <div class="chemistry-card__body">
+                <p class="mini-label" data-i18n="intro.chemLabel">En una frase</p>
+                <p class="chemistry-card__text" data-i18n="intro.chemText">El aceite de coco se extrae de la pulpa blanca del coco. Es rico en ácidos grasos saturados de cadena media, especialmente en ácido láurico, su componente más característico.</p>
+              </div>
+            </div>
+
+            <p class="prose" data-i18n="intro.p2">Esa composición lo hace relativamente estable al calor y sólido a temperatura ambiente fresca. Eso es un hecho químico. Lo que varía enormemente es cómo se extrae y qué se le hace después. Ahí nacen las diferencias entre tipos de aceite, y ahí también entran los trucos de marketing.</p>
+
+            <blockquote class="pull-quote">
+              <svg class="pull-quote__icon" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <p data-i18n="intro.quote">Elegir bien no es un acto de fe: es una decisión informada.</p>
             </blockquote>
           </div>
 
-          <div class="legend">
-            <h3 id="leyenda-title">Clave de lectura</h3>
-            <ul>
-              <li>
-                <span class="tag tag--evidence">Evidencia</span>
-                <p>Lo respaldado por estudios, con sus condiciones y límites.</p>
-              </li>
-              <li>
-                <span class="tag tag--matiz">Matiz</span>
-                <p>Lo que depende del método, la dosis o el contexto.</p>
-              </li>
-              <li>
-                <span class="tag tag--propaganda">Propaganda</span>
-                <p>Lo que suena a beneficio pero no está demostrado o se usa para vender.</p>
-              </li>
-            </ul>
-            <p class="legend-note">Las etiquetas se usan a lo largo de toda la página.</p>
-          </div>
+          <aside class="intro-aside">
+            <figure class="photo-card photo-card--tilt">
+              <div class="photo-card__frame">
+                <img src="assets/img/coconut-oil-jar.webp" width="1400" height="933" alt="Tarro de vidrio con aceite de coco blanco y sólido, con una cuchara de madera" data-i18n-alt="intro.imgAlt" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="photo-card__caption">
+                <span class="photo-card__text" data-i18n="intro.imgCaption">Aceite de coco sólido a temperatura ambiente fresca: la forma más común de encontrarlo en un tarro.</span>
+                <span class="photo-card__credit"><span data-i18n="intro.creditBy">Foto:</span> <a href="https://commons.wikimedia.org/wiki/File:Coconut-oil-on-wooden-spoon.jpg" target="_blank" rel="noopener noreferrer">greek food ta mystika</a> · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Coconut-oil-on-wooden-spoon.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+
+        <div class="legend" aria-label="Cómo leer las etiquetas del ensayo" data-i18n-aria-label="intro.legendAria">
+          <article class="legend-card legend-card--evidencia">
+            <span class="legend-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+            <div>
+              <h3 class="legend-card__title"><span class="tag tag--evidencia" data-i18n="badges.evidencia">Evidencia</span></h3>
+              <p data-i18n="intro.legendEvidencia">Lo que estudios y datos respaldan con claridad.</p>
+            </div>
+          </article>
+          <article class="legend-card legend-card--matiz">
+            <span class="legend-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-scale"></use></svg></span>
+            <div>
+              <h3 class="legend-card__title"><span class="tag tag--matiz" data-i18n="badges.matiz">Matiz</span></h3>
+              <p data-i18n="intro.legendMatiz">Donde la evidencia pide condiciones, contexto y cuidado.</p>
+            </div>
+          </article>
+          <article class="legend-card legend-card--propaganda">
+            <span class="legend-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span>
+            <div>
+              <h3 class="legend-card__title"><span class="tag tag--propaganda" data-i18n="badges.propaganda">Propaganda</span></h3>
+              <p data-i18n="intro.legendPropaganda">Promesas que suenan científicas, pero no lo son.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--white" id="tipos" aria-labelledby="tipos-title">
-      <div class="wrap">
+    <!-- ===================== 02 TIPOS DE ACEITE ===================== -->
+    <section class="section section--tipos" id="tipos" aria-labelledby="tipos-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">02 · Tipos de aceite</p>
-          <h2 id="tipos-title">No todo lo que se vende como «aceite de coco» es igual</h2>
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">02</span><span data-i18n="tipos.kicker">Tipos de aceite</span></p>
+            <h2 class="section-title" id="tipos-title" data-i18n="tipos.title">Cinco nombres, cinco realidades</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="tipos.lead">Del refinado RBD al «extra virgen»: lo que importa no es el adjetivo de la etiqueta, sino cómo se extrajo y qué se le hizo después. Estas son las diferencias que conviene mirar.</p>
+          </div>
         </header>
-        <p class="section-lead">La materia prima, el refinado y el método de extracción cambian el producto. Estas son las categorías más comunes y cómo leerlas sin extremismos.</p>
 
-        <div class="cards">
+        <div class="types-grid">
           <article class="type-card type-card--rbd">
             <div class="type-card__top">
-              <h3>Aceite refinado RBD</h3>
-              <span class="type-card__code">RBD</span>
+              <span class="type-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-drop"></use></svg></span>
+              <span class="tag tag--matiz" data-i18n="badges.matiz">Matiz</span>
             </div>
-            <p class="type-card__desc">Refinado, blanqueado y desodorizado. Se produce a partir de <strong>copra</strong>, la pulpa de coco seca. Es el más común en países tropicales y suele venderse simplemente como «aceite de coco».</p>
-            <ul class="claims">
-              <li><span class="tag tag--evidence">Evidencia</span> El refinado no cambia el perfil de ácidos grasos: el ácido láurico sigue ahí. No es un producto «peligroso» por ser refinado.</li>
-              <li><span class="tag tag--matiz">Matiz</span> Puede usar solventes como el hexano y perder antioxidantes naturales. Si te preocupa el tema, busca refinados sin solventes.</li>
-              <li><span class="tag tag--propaganda">Propaganda</span> «Todo refinado es veneno» es falso. También lo es que el refinado conserve los mismos antioxidantes que el virgen.</li>
+            <h3 class="type-card__title"><span data-i18n="tipos.rbd.name">Aceite refinado RBD</span><span class="type-card__sub" data-i18n="tipos.rbd.sub">Refinado, blanqueado y desodorizado</span></h3>
+            <p class="type-card__summary" data-i18n="tipos.rbd.summary">Se produce a partir de copra, la pulpa de coco seca. Es el aceite más común en países tropicales y suele venderse simplemente como «aceite de coco» cuando la etiqueta no especifica más.</p>
+            <ul class="point-list">
+              <li class="point-list__item point-list__item--good">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="tipos.labelValid">Lo válido</span></span>
+                <p data-i18n="tipos.rbd.valid">El refinado RBD no cambia el perfil de ácidos grasos: el ácido láurico sigue ahí. No es un producto peligroso por ser refinado.</p>
+              </li>
+              <li class="point-list__item point-list__item--watch">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><span data-i18n="tipos.labelWatch">Lo que conviene vigilar</span></span>
+                <p data-i18n="tipos.rbd.watch">Puede usar solventes como el hexano y pierde antioxidantes naturales. Si te preocupa el tema, busca aceites refinados sin solventes.</p>
+              </li>
+              <li class="point-list__item point-list__item--myth">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="tipos.labelPropaganda">Lo propagandístico</span></span>
+                <p data-i18n="tipos.rbd.propaganda">Decir que «todo aceite refinado es veneno» es falso. También es falso decir que el refinado conserva los mismos antioxidantes que el virgen: no es así.</p>
+              </li>
             </ul>
           </article>
 
           <article class="type-card type-card--hydrogenated">
             <div class="type-card__top">
-              <h3>Aceite hidrogenado</h3>
-              <span class="type-card__code">Evitar</span>
+              <span class="type-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+              <span class="tag tag--evidencia" data-i18n="badges.evidencia">Evidencia</span>
             </div>
-            <p class="type-card__desc">Se genera al añadir hidrógeno para que el aceite siga sólido a temperaturas altas, por ejemplo en repostería industrial.</p>
-            <ul class="claims">
-              <li><span class="tag tag--evidence">Evidencia</span> La hidrogenación genera <strong>grasas trans</strong> asociadas con mayor riesgo cardiovascular. Es el caso en que la advertencia es sólida.</li>
-              <li><span class="tag tag--matiz">Matiz</span> Se usa para mantener el aceite sólido a temperaturas altas; no es una elección casual de la etiqueta.</li>
-              <li><span class="tag tag--propaganda">Propaganda</span> «Más estable» no es una ventaja si el resultado son grasas trans. Evítalo como aceite comestible.</li>
+            <h3 class="type-card__title"><span data-i18n="tipos.hidro.name">Aceite hidrogenado</span><span class="type-card__sub" data-i18n="tipos.hidro.sub">Grasas trans: la advertencia sólida</span></h3>
+            <p class="type-card__summary" data-i18n="tipos.hidro.summary">Se hidrogena para que el aceite siga sólido a temperaturas altas, por ejemplo en repostería industrial. Aquí sí hay que ser claros.</p>
+            <ul class="point-list">
+              <li class="point-list__item point-list__item--good">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="tipos.labelValid">Lo válido</span></span>
+                <p data-i18n="tipos.hidro.valid">La hidrogenación genera grasas trans, asociadas con mayor riesgo cardiovascular. Las grasas trans son un problema real de salud.</p>
+              </li>
+              <li class="point-list__item point-list__item--myth">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="tipos.labelPractice">En la práctica</span></span>
+                <p data-i18n="tipos.hidro.practice">Evítalo como aceite comestible. Es el único caso en que la advertencia es sólida y la decisión es clara.</p>
+              </li>
             </ul>
           </article>
 
           <article class="type-card type-card--mct">
             <div class="type-card__top">
-              <h3>Aceite líquido o «MCT»</h3>
-              <span class="type-card__code">Fraccionado</span>
+              <span class="type-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-flask"></use></svg></span>
+              <span class="type-card__tags">
+                <span class="tag tag--matiz" data-i18n="badges.matiz">Matiz</span>
+                <span class="tag tag--propaganda" data-i18n="badges.propaganda">Propaganda</span>
+              </span>
             </div>
-            <p class="type-card__desc">Se promociona como «aceite de coco que no se solidifica ni en el refrigerador». En realidad es <strong>aceite fraccionado</strong>: se le ha quitado el ácido láurico.</p>
-            <ul class="claims">
-              <li><span class="tag tag--matiz">Matiz</span> Es un aceite refinado, útil como suplemento de triglicéridos de cadena media en contextos específicos.</li>
-              <li><span class="tag tag--propaganda">Propaganda</span> Venderlo como «mejor aceite de coco» es engañoso. No es aceite de coco completo; le falta justamente su componente más característico.</li>
+            <h3 class="type-card__title"><span data-i18n="tipos.mct.name">Aceite líquido o «MCT»</span><span class="type-card__sub" data-i18n="tipos.mct.sub">Fraccionado: le falta el ácido láurico</span></h3>
+            <p class="type-card__summary" data-i18n="tipos.mct.summary">Se promociona como «el aceite de coco que no se solidifica ni en el refrigerador». En realidad es aceite fraccionado: se le ha quitado el ácido láurico y es un subproducto de la industria del ácido láurico.</p>
+            <ul class="point-list">
+              <li class="point-list__item point-list__item--good">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="tipos.labelValid">Lo válido</span></span>
+                <p data-i18n="tipos.mct.valid">Es un aceite refinado, útil como suplemento de triglicéridos de cadena media en contextos específicos.</p>
+              </li>
+              <li class="point-list__item point-list__item--myth">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="tipos.labelPropaganda">Lo propagandístico</span></span>
+                <p data-i18n="tipos.mct.propaganda">Venderlo como «mejor aceite de coco» es engañoso. No es aceite de coco completo: le falta justamente su componente más característico.</p>
+              </li>
             </ul>
           </article>
 
-          <article class="type-card type-card--virgin">
+          <article class="type-card type-card--virgen">
             <div class="type-card__top">
-              <h3>Aceite virgen</h3>
-              <span class="type-card__code">Virgen</span>
+              <span class="type-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-leaf"></use></svg></span>
+              <span class="tag tag--matiz" data-i18n="badges.matiz">Matiz</span>
             </div>
-            <p class="type-card__desc">La idea central es que se elabora <strong>sin partir de copra seca</strong>, es decir, desde coco fresco. Pero no todos los «vírgenes» son iguales.</p>
-            <ul class="claims">
-              <li><span class="tag tag--evidence">Evidencia</span> Los aceites vírgenes suelen conservar más antioxidantes y compuestos fenólicos que los refinados.</li>
-              <li><span class="tag tag--matiz">Matiz</span> No existe una certificación mundial única de «virgen». Algunos se prensan desde coco seco y otros desde leche de coco.</li>
-              <li><span class="tag tag--propaganda">Propaganda</span> «Natural» o «virgen» no garantiza superioridad automática. Hay que revisar el método de extracción.</li>
+            <h3 class="type-card__title"><span data-i18n="tipos.virgen.name">Aceite virgen</span><span class="type-card__sub" data-i18n="tipos.virgen.sub">Coco fresco, sin certificación única</span></h3>
+            <p class="type-card__summary" data-i18n="tipos.virgen.summary">El término «virgen» se popularizó para distinguir aceites menos refinados. La idea central es que se elabora sin partir de copra seca, es decir, desde coco fresco.</p>
+            <ul class="point-list">
+              <li class="point-list__item point-list__item--good">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="tipos.labelValid">Lo válido</span></span>
+                <p data-i18n="tipos.virgen.valid">Los aceites vírgenes suelen conservar más antioxidantes y compuestos fenólicos que los refinados.</p>
+              </li>
+              <li class="point-list__item point-list__item--watch">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-scale"></use></svg><span data-i18n="tipos.labelProblematic">Lo problemático</span></span>
+                <p data-i18n="tipos.virgen.watch">No existe una certificación mundial única de «virgen»: cualquiera puede ponerlo en la etiqueta. Además, algunos aceites «vírgenes» se hacen prensando coco seco y otros desde leche de coco. No todos son iguales.</p>
+              </li>
             </ul>
           </article>
 
-          <article class="type-card type-card--extra">
+          <article class="type-card type-card--extravirgen">
             <div class="type-card__top">
-              <h3>Aceite «extra virgen»</h3>
-              <span class="type-card__code">Marketing</span>
+              <span class="type-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-quote"></use></svg></span>
+              <span class="tag tag--propaganda" data-i18n="badges.propaganda">Propaganda</span>
             </div>
-            <p class="type-card__desc">En el aceite de oliva, «extra virgen» tiene una definición regulada. En el aceite de coco, <strong>no</strong>.</p>
-            <ul class="claims">
-              <li><span class="tag tag--evidence">Evidencia</span> No existe una definición aceptada ni una certificación equivalente para el aceite de coco.</li>
-              <li><span class="tag tag--matiz">Matiz</span> Lo relevante no es el adjetivo, sino el método de extracción y el tipo de materia prima.</li>
-              <li><span class="tag tag--propaganda">Propaganda</span> Pagar más por «extra virgen» pensando que es superior a «virgen» no tiene respaldo. Es la misma categoría con una etiqueta más bonita.</li>
+            <h3 class="type-card__title"><span data-i18n="tipos.extra.name">Aceite «extra virgen»</span><span class="type-card__sub" data-i18n="tipos.extra.sub">Una etiqueta más bonita, no una categoría superior</span></h3>
+            <p class="type-card__summary" data-i18n="tipos.extra.summary">En el aceite de oliva, «extra virgen» tiene una definición regulada. En el aceite de coco, no: no hay una definición aceptada ni una certificación equivalente.</p>
+            <ul class="point-list">
+              <li class="point-list__item point-list__item--watch">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="tipos.labelValid">Lo válido</span></span>
+                <p data-i18n="tipos.extra.valid">Ninguno. «Extra virgen» en aceite de coco es, en la práctica, un término de marketing.</p>
+              </li>
+              <li class="point-list__item point-list__item--myth">
+                <span class="point-list__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="tipos.labelPropaganda">Lo propagandístico</span></span>
+                <p data-i18n="tipos.extra.propaganda">Pagar más por «extra virgen» pensando que es superior a «virgen» no tiene respaldo. Es la misma categoría con una etiqueta más bonita.</p>
+              </li>
             </ul>
           </article>
         </div>
 
-        <div class="table-card table-card--spaced table-card--types">
-          <div class="table-wrap" role="region" aria-label="Tabla 7. Tipos de aceite y lectura crítica" tabindex="0">
-            <table>
-              <caption>Tabla 7. Tipos de aceite y lectura crítica</caption>
+        <div class="source-panel">
+          <figure class="source-panel__figure">
+            <div class="photo-card__frame photo-card__frame--square">
+              <img src="assets/img/copra-drying.webp" width="1280" height="853" alt="Medios cocos partidos y abiertos secándose al sol para convertirse en copra" data-i18n-alt="tipos.copraAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="photo-card__caption">
+              <span class="photo-card__text" data-i18n="tipos.copraCaption">Cocos partidos secándose al sol para convertirse en copra: la materia prima del aceite refinado RBD.</span>
+              <span class="photo-card__credit"><span data-i18n="intro.creditBy">Foto:</span> <a href="https://commons.wikimedia.org/wiki/File:Coconuts_drying_before_being_processed_into_copra,_Polomuhu_village,_Central_Province,_Solomon_Islands_2004._Photo-_Peter_Davis_-_AusAID_(10687170956).jpg" target="_blank" rel="noopener noreferrer">Peter Davis / AusAID</a> · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Coconuts_drying_before_being_processed_into_copra,_Polomuhu_village,_Central_Province,_Solomon_Islands_2004._Photo-_Peter_Davis_-_AusAID_(10687170956).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+
+          <div class="source-panel__body">
+            <p class="mini-label" data-i18n="tipos.sourceLabel">Lectura crítica · documento [3]</p>
+            <h3 class="subtitle" data-i18n="tipos.sourceTitle">Lo rescatable de CoconutOil.com</h3>
+            <p class="prose" data-i18n="tipos.sourceIntro">El documento [3] aporta una clasificación útil del mercado, aunque debe leerse con cautela por su sesgo promocional:</p>
+            <div class="source-panel__lists">
+              <div>
+                <h4 class="list-title list-title--good"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="tipos.sourceGoodTitle">Aporta</span></h4>
+                <ul class="check-list">
+                  <li data-i18n="tipos.sourceGood1">Distingue refinado RBD, prensado por expulsor, hidrogenado, líquido/MCT, virgen y «extra virgen».</li>
+                  <li data-i18n="tipos.sourceGood2">Recuerda que «extra virgen» no tiene definición regulada en aceite de coco.</li>
+                  <li data-i18n="tipos.sourceGood3">Advierte que el aceite hidrogenado puede contener grasas trans.</li>
+                  <li data-i18n="tipos.sourceGood4">Explica que el aceite líquido/MCT es fraccionado y carece de ácido láurico.</li>
+                  <li data-i18n="tipos.sourceGood5">Describe la molienda húmeda desde leche de coco, con fermentación y calentamiento, y cita estudios que la asocian con calor controlado y más antioxidantes.</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="list-title list-title--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="tipos.sourceBadTitle">No discute</span></h4>
+                <ul class="warn-list">
+                  <li data-i18n="tipos.sourceBad1">Los riesgos del calentamiento prolongado del aceite ya elaborado.</li>
+                  <li data-i18n="tipos.sourceBad2">Ensayos clínicos en humanos.</li>
+                </ul>
+                <p class="source-panel__caveat" data-i18n="tipos.sourceCaveat">Por eso se usa para describir el mercado y los mitos, nunca como evidencia clínica.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-card table-card--wide">
+          <div class="table-scroll" role="region" aria-label="Tabla 7: tipos de aceite y lectura crítica" data-i18n-aria-label="tipos.table.region" tabindex="0">
+            <table class="data-table data-table--types">
+              <caption data-i18n="tipos.table.caption">Tabla 7. Tipos de aceite y lectura crítica</caption>
               <thead>
                 <tr>
-                  <th scope="col">Tipo</th>
-                  <th scope="col">Materia prima</th>
-                  <th scope="col">Qué dice el marketing</th>
-                  <th scope="col">Lectura crítica</th>
+                  <th scope="col" data-i18n="tipos.table.thTipo">Tipo</th>
+                  <th scope="col" data-i18n="tipos.table.thMateria">Materia prima</th>
+                  <th scope="col" data-i18n="tipos.table.thMarketing">Qué dice el marketing</th>
+                  <th scope="col" data-i18n="tipos.table.thLectura">Lectura crítica</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <th scope="row"><abbr title="refinado, blanqueado y desodorizado">RBD</abbr></th>
-                  <td>Copra seca</td>
-                  <td>«Aceite de coco» genérico</td>
-                  <td>No cambia los ácidos grasos; puede perder antioxidantes y usar solventes.</td>
+                  <th scope="row">RBD</th>
+                  <td data-i18n="tipos.table.rbdMateria">Copra seca</td>
+                  <td data-i18n="tipos.table.rbdMarketing">«Aceite de coco» genérico</td>
+                  <td data-i18n="tipos.table.rbdLectura">No cambia los ácidos grasos; puede perder antioxidantes y usar solventes.</td>
                 </tr>
                 <tr>
-                  <th scope="row">Hidrogenado</th>
-                  <td>Refinado</td>
-                  <td>«Más estable»</td>
-                  <td>Evitar: puede generar grasas trans.</td>
+                  <th scope="row" data-i18n="tipos.table.hidroTipo">Hidrogenado</th>
+                  <td data-i18n="tipos.table.hidroMateria">Refinado</td>
+                  <td data-i18n="tipos.table.hidroMarketing">«Más estable»</td>
+                  <td class="cell--risk" data-i18n="tipos.table.hidroLectura">Evitar: puede generar grasas trans.</td>
                 </tr>
                 <tr>
-                  <th scope="row">MCT / líquido</th>
-                  <td>Fraccionado</td>
-                  <td>«No se solidifica»</td>
-                  <td>No es aceite completo; le falta ácido láurico.</td>
+                  <th scope="row">MCT / <span data-i18n="tipos.table.liquido">líquido</span></th>
+                  <td data-i18n="tipos.table.mctMateria">Fraccionado</td>
+                  <td data-i18n="tipos.table.mctMarketing">«No se solidifica»</td>
+                  <td data-i18n="tipos.table.mctLectura">No es aceite completo; le falta ácido láurico.</td>
                 </tr>
                 <tr>
-                  <th scope="row">Virgen</th>
-                  <td>Coco fresco</td>
-                  <td>«Natural»</td>
-                  <td>Sin certificación única; revisar el método.</td>
+                  <th scope="row" data-i18n="tipos.table.virgenTipo">Virgen</th>
+                  <td data-i18n="tipos.table.virgenMateria">Coco fresco</td>
+                  <td data-i18n="tipos.table.virgenMarketing">«Natural»</td>
+                  <td data-i18n="tipos.table.virgenLectura">Sin certificación única; revisar el método de extracción.</td>
                 </tr>
                 <tr>
-                  <th scope="row">Extra virgen</th>
-                  <td>Variable</td>
-                  <td>«Superior»</td>
-                  <td>Término de marketing sin definición regulada.</td>
+                  <th scope="row" data-i18n="tipos.table.extraTipo">Extra virgen</th>
+                  <td data-i18n="tipos.table.extraMateria">Variable</td>
+                  <td data-i18n="tipos.table.extraMarketing">«Superior»</td>
+                  <td class="cell--warn" data-i18n="tipos.table.extraLectura">Término de marketing sin definición regulada.</td>
                 </tr>
               </tbody>
-              <tfoot>
-                <tr>
-                  <td colspan="4">Fuente: [3], con matices críticos. La comparación de métodos de extracción se apoya en [1].</td>
-                </tr>
-              </tfoot>
             </table>
           </div>
+          <p class="table-note" data-i18n="tipos.table.note">Fuente: [3], con matices críticos. Se usa para describir tipos de mercado y mitos, no como evidencia clínica.</p>
         </div>
-
-        <div class="image-duo image-duo--single">
-          <figure class="figure-card">
-            <img src="assets/img/coconut-oil-jar.jpg" width="960" height="640" alt="Frasco de vidrio abierto con aceite de coco blanco y sólido." loading="lazy" decoding="async">
-            <figcaption><strong>Aceite de coco.</strong> A temperatura ambiente fresca puede verse sólido o semisólido. Foto: Dana Tentis · CC0.</figcaption>
-          </figure>
-        </div>
-
-        <p class="section-note"><strong>Limitación:</strong> las categorías comerciales no son perfectamente excluyentes. Un mismo producto puede describirse con varios adjetivos; por eso conviene mirar el método de extracción y la materia prima, no solo la etiqueta.</p>
       </div>
     </section>
 
-    <section class="section section--cream" id="calor" aria-labelledby="calor-title">
-      <div class="wrap">
+    <!-- ===================== 03 EL DEBATE DEL CALOR ===================== -->
+    <section class="section section--dark section--heat" id="calor" aria-labelledby="calor-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">03 · El debate del calor</p>
-          <h2 id="calor-title">¿Frío o caliente? La pregunta está mal planteada</h2>
+          <div class="section-head__left">
+            <p class="kicker kicker--light"><span class="kicker__num">03</span><span data-i18n="calor.kicker">El debate del calor</span></p>
+            <h2 class="section-title" id="calor-title" data-i18n="calor.title">El calor no es el villano (ni el héroe)</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead lead--light" data-i18n="calor.lead">Existe una creencia extendida de que «prensado en frío» o «crudo» es siempre mejor porque el calor destruye los antioxidantes. En el aceite de coco, la evidencia muestra algo más matizado.</p>
+          </div>
         </header>
-        <p class="section-lead">Existe una creencia extendida de que «prensado en frío» o «crudo» es siempre mejor porque el calor destruye los antioxidantes. En el caso del aceite de coco, la evidencia muestra algo más matizado.</p>
 
-        <div class="split">
-          <div class="prose">
-            <h3>Lo que dice la investigación</h3>
-            <p>Un estudio clave de Seneviratne y colaboradores [1] comparó aceite extraído en frío (<strong>CECO</strong>) con aceite extraído en caliente (<strong>HECO</strong>), ambos desde leche de coco. En la mezcla completa de endospermo —pulpa blanca + testa + agua de coco— los resultados fueron:</p>
-            <ul class="data-points">
-              <li><strong>CECO:</strong> 66 ± 3 mg/kg de fenoles totales.</li>
-              <li><strong>HECO:</strong> 449 ± 4 mg/kg de fenoles totales.</li>
-            </ul>
-            <p>Es decir, el HECO tenía aproximadamente <strong>6,8 veces más fenoles</strong> que el CECO [1]. Además, el HECO mostró mayor potencial antioxidante en ensayos de DPPH, en el ensayo de desoxirribosa y en un ensayo <em>in vivo</em> de capacidad antioxidante del suero en ratas [1].</p>
-            <div class="callout callout--warning">
-              <p><strong>Pero atención:</strong> esa conclusión se basa en marcadores antioxidantes, no en ensayos clínicos en humanos. Más antioxidantes en el aceite no equivale automáticamente a más salud demostrada.</p>
+        <div class="heat-top">
+          <div class="heat-copy">
+            <div class="abbr-row">
+              <div class="abbr-pill abbr-pill--ceco"><strong>CECO</strong><span data-i18n="calor.ceco">extraído en frío desde leche de coco</span></div>
+              <div class="abbr-pill abbr-pill--heco"><strong>HECO</strong><span data-i18n="calor.heco">extraído en caliente desde leche de coco</span></div>
+            </div>
+            <h3 class="subtitle subtitle--light" data-i18n="calor.h3">El experimento clave: CECO frente a HECO</h3>
+            <p class="prose prose--light" data-i18n="calor.p1">Un estudio clave de Seneviratne y colaboradores [1] comparó aceite extraído en frío (CECO) con aceite extraído en caliente (HECO), ambos desde leche de coco. En la mezcla completa de endospermo —pulpa blanca + testa + agua de coco— los resultados fueron claros.</p>
+            <p class="prose prose--light" data-i18n="calor.p2">El HECO tenía aproximadamente 6,8 veces más fenoles que el CECO [1]. Además, mostró mayor potencial antioxidante que el CECO en ensayos de DPPH, en el ensayo de desoxirribosa y en un ensayo in vivo de capacidad antioxidante del suero en ratas. El artículo concluye que su consumo podría ofrecer mayores beneficios antioxidantes para la salud que el CECO [1].</p>
+            <div class="callout callout--nuance">
+              <span class="callout__icon" aria-hidden="true"><svg class="icon"><use href="#i-scale"></use></svg></span>
+              <div>
+                <p class="callout__title" data-i18n="calor.cautionTitle">Atención: marcadores, no milagros</p>
+                <p class="callout__text" data-i18n="calor.cautionText">Esa conclusión se basa en marcadores antioxidantes, no en ensayos clínicos en humanos. Más antioxidantes en el aceite no equivale automáticamente a más salud demostrada.</p>
+              </div>
             </div>
           </div>
-          <figure class="figure-card figure-card--tall">
-            <img src="assets/img/coconut-milk.jpg" width="684" height="1024" alt="Coco partido por la mitad del que escurre leche de coco blanca." loading="lazy" decoding="async">
-            <figcaption><strong>Leche de coco.</strong> La emulsión de la que hablan CECO y HECO. Foto: John Revo Puno · CC BY 2.0.</figcaption>
-          </figure>
-        </div>
 
-        <div class="chart-grid chart-grid--wide">
-          <figure class="chart-card" id="grafica-1">
-            <div class="chart-card__head">
-              <h3>Fenoles totales CECO vs HECO</h3>
-              <p class="chart-card__note">HECO ≈ 6,8 veces CECO. Fuente: [1].</p>
-            </div>
-            <div class="chart-frame">
-              <div class="chart-canvas">
-                <canvas id="chart-fenoles" role="img" aria-label="Gráfica de barras: CECO 66 miligramos por kilo y HECO 449 miligramos por kilo de fenoles totales en la mezcla WK más CT más CW." aria-describedby="grafica-1-desc">CECO: 66 mg/kg. HECO: 449 mg/kg.</canvas>
+          <div class="heat-data">
+            <figure class="chart-card" id="grafica-1" data-chart-figure="c1" aria-labelledby="chart-1-title">
+              <div class="chart-card__head">
+                <p class="fig-label"><span data-i18n="charts.figure">Gráfica</span> <span>1</span></p>
+                <h3 class="chart-title" id="chart-1-title" data-i18n="charts.c1.title">Fenoles totales en aceite de coco, mezcla WK + CT + CW</h3>
               </div>
-              <p class="chart-fallback" hidden>No se pudo cargar la gráfica. Los datos están en la tabla inferior.</p>
-            </div>
-            <details class="chart-data">
-              <summary>Ver datos de la gráfica 1 en tabla</summary>
-              <div class="table-wrap">
-                <table>
-                  <caption>Datos de la gráfica 1</caption>
-                  <thead><tr><th scope="col">Aceite</th><th scope="col" class="num">Fenoles (mg/kg)</th></tr></thead>
+              <p class="chart-desc" id="chart-1-desc" data-i18n="charts.c1.desc">Barras verticales: CECO 66 mg/kg y HECO 449 mg/kg. HECO tiene aproximadamente 6,8 veces más fenoles que CECO.</p>
+              <div class="chart-legend">
+                <span class="legend-item"><i class="legend-dot legend-dot--brown" aria-hidden="true"></i><span data-i18n="charts.c1.legCeco">CECO · extracción en frío</span></span>
+                <span class="legend-item"><i class="legend-dot legend-dot--gold" aria-hidden="true"></i><span data-i18n="charts.c1.legHeco">HECO · extracción en caliente</span></span>
+              </div>
+              <div class="chart-stage" data-chart-stage="c1">
+                <canvas id="chart-1" role="img" aria-label="Gráfica de barras: fenoles totales, CECO 66 mg/kg y HECO 449 mg/kg. Fuente [1]." data-i18n-aria-label="charts.c1.aria" aria-describedby="chart-1-desc"></canvas>
+              </div>
+              <div class="chart-fallback" data-chart-fallback="c1" role="region" aria-label="Tabla alternativa de la gráfica 1">
+                <table class="fallback-table"><caption>Tabla alternativa · Gráfica 1. Fenoles totales (mg/kg)</caption><thead><tr><th scope="col">Aceite</th><th scope="col">Fenoles totales (mg/kg)</th></tr></thead><tbody><tr><th scope="row">CECO · extracción en frío</th><td>66</td></tr><tr><th scope="row">HECO · extracción en caliente</th><td>449</td></tr></tbody><tfoot><tr><td colspan="2">Fuente: [1]. HECO ≈ 6,8 × CECO.</td></tr></tfoot></table>
+              </div>
+              <p class="chart-note" data-i18n="charts.c1.note">HECO ≈ 6,8 veces CECO. Fuente [1].</p>
+            </figure>
+
+            <div class="table-card table-card--on-dark">
+              <div class="table-scroll" role="region" aria-label="Tabla 1: fenoles totales CECO vs HECO" data-i18n-aria-label="calor.table1.region" tabindex="0">
+                <table class="data-table data-table--compact">
+                  <caption data-i18n="calor.table1.caption">Tabla 1. Fenoles totales CECO vs HECO</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="calor.table1.thMezcla">Mezcla</th>
+                      <th scope="col" class="num">CECO <span data-i18n="calor.table1.unit">(mg/kg)</span></th>
+                      <th scope="col" class="num">HECO <span data-i18n="calor.table1.unit">(mg/kg)</span></th>
+                    </tr>
+                  </thead>
                   <tbody>
-                    <tr><th scope="row">CECO</th><td class="num">66</td></tr>
-                    <tr><th scope="row">HECO</th><td class="num">449</td></tr>
+                    <tr>
+                      <th scope="row">WK + CT + CW</th>
+                      <td class="num">66 ± 3</td>
+                      <td class="num cell--heco">449 ± 4</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
-            </details>
-            <figcaption id="grafica-1-desc">Comparación de fenoles totales en la mezcla WK + CT + CW. CECO = extraído en frío; HECO = extraído en caliente. Fuente: [1].</figcaption>
-          </figure>
-
-          <div class="table-card">
-            <div class="table-wrap" role="region" aria-label="Tabla 1. Fenoles totales CECO vs HECO" tabindex="0">
-              <table>
-                <caption>Tabla 1. Fenoles totales CECO vs HECO</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Mezcla</th>
-                    <th scope="col" class="num">CECO (mg/kg)</th>
-                    <th scope="col" class="num">HECO (mg/kg)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">WK + CT + CW</th>
-                    <td class="num">66 ± 3</td>
-                    <td class="num">449 ± 4</td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr><td colspan="3">Fuente: [1]. CECO = extraído en frío; HECO = extraído en caliente, ambos desde leche de coco.</td></tr>
-                </tfoot>
-              </table>
+              <p class="table-note" data-i18n="calor.table1.note">Fuente: [1]. Valores expresados como media ± desviación reportada en el ensayo.</p>
             </div>
           </div>
         </div>
 
-        <div class="prose prose--narrow">
-          <h3>¿Por qué el calor de extracción favorece los fenoles?</h3>
-          <p>El estudio [1] explica que, durante la extracción en caliente:</p>
-          <ol class="steps">
-            <li>El agua de la emulsión se evapora y <strong>concentra los fenoles</strong> en la fase acuosa.</li>
-            <li>La temperatura alta <strong>aumenta la solubilidad de los fenoles polares</strong> en el aceite.</li>
-            <li>Así, más fenoles procedentes de la fase acuosa y de la <strong>testa del coco</strong> se incorporan al aceite.</li>
-          </ol>
-          <p>En CECO, en cambio, los fenoles permanecen en la fase acuosa y no se incorporan eficientemente al aceite porque la temperatura es baja [1].</p>
+        <div class="steps-layout">
+          <div class="steps-block">
+            <h3 class="subtitle subtitle--light" data-i18n="calor.whyTitle">¿Por qué el calor de extracción favorece los fenoles?</h3>
+            <ol class="steps-list">
+              <li class="step-card">
+                <span class="step-card__num">1</span>
+                <h4 class="step-card__title" data-i18n="calor.step1Title">Se concentra el agua</h4>
+                <p class="step-card__text" data-i18n="calor.step1Text">El agua de la emulsión se evapora y concentra los fenoles en la fase acuosa.</p>
+              </li>
+              <li class="step-card">
+                <span class="step-card__num">2</span>
+                <h4 class="step-card__title" data-i18n="calor.step2Title">Aumenta la solubilidad</h4>
+                <p class="step-card__text" data-i18n="calor.step2Text">La temperatura alta aumenta la solubilidad de los fenoles polares en el aceite.</p>
+              </li>
+              <li class="step-card">
+                <span class="step-card__num">3</span>
+                <h4 class="step-card__title" data-i18n="calor.step3Title">Se incorporan al aceite</h4>
+                <p class="step-card__text" data-i18n="calor.step3Text">Más fenoles procedentes de la fase acuosa y de la testa del coco se incorporan al aceite.</p>
+              </li>
+            </ol>
+            <p class="steps-note" data-i18n="calor.whyNote">En CECO, en cambio, los fenoles permanecen en la fase acuosa y no se incorporan eficientemente al aceite porque la temperatura es baja [1].</p>
+          </div>
+
+          <figure class="photo-card photo-card--dark photo-card--portrait">
+            <div class="photo-card__frame">
+              <img src="assets/img/coconut-milk-artisanal.webp" width="960" height="1444" alt="Persona exprimiendo ralladura de coco a mano para preparar leche de coco de forma artesanal" data-i18n-alt="calor.imgAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="photo-card__caption">
+              <span class="photo-card__text" data-i18n="calor.imgCaption">Preparación artesanal de leche de coco: la emulsión de la que parte la extracción en húmedo.</span>
+              <span class="photo-card__credit"><span data-i18n="intro.creditBy">Foto:</span> <a href="https://commons.wikimedia.org/wiki/File:Making_of_Coconut_Milk.jpg" target="_blank" rel="noopener noreferrer">Peace Corps</a> · <span data-i18n="calor.pd">dominio público</span> · <a href="https://commons.wikimedia.org/wiki/File:Making_of_Coconut_Milk.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
         </div>
 
-        <div class="trap">
-          <div class="trap__intro">
-            <p class="section-kicker">La trampa</p>
-            <h3>No es lo mismo calentar durante la extracción que calentar el aceite ya hecho</h3>
-            <p>Este matiz casi nadie lo explica, y conviene grabarlo.</p>
+        <div class="trap-panel">
+          <div class="trap-panel__head">
+            <p class="mini-label mini-label--gold" data-i18n="calor.trapLabel">El matiz que casi nadie explica</p>
+            <h3 class="subtitle subtitle--light" data-i18n="calor.trapTitle">No es lo mismo calentar durante la extracción que calentar el aceite ya hecho</h3>
           </div>
-          <div class="trap__cards">
-            <article class="callout callout--gold">
-              <h4>Calor durante la extracción</h4>
-              <p>Calentar la leche de coco a 100–120 °C, hasta evaporar el agua, puede <strong>aumentar</strong> la incorporación de fenoles al aceite. Es lo que muestra la evidencia [1].</p>
+          <div class="trap-grid">
+            <article class="trap-card trap-card--good">
+              <div class="trap-card__top">
+                <span class="trap-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-flame"></use></svg></span>
+                <span class="tag tag--gold" data-i18n="calor.trapGoodTag">Durante la extracción</span>
+              </div>
+              <h4 class="trap-card__title" data-i18n="calor.trapGoodTitle">Leche de coco, 100–120 °C</h4>
+              <p class="trap-card__text" data-i18n="calor.trapGoodText">Mientras se evapora el agua, el calor controlado puede aumentar la incorporación de fenoles al aceite [1].</p>
+              <p class="trap-card__result"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg><span data-i18n="calor.trapGoodResult">Más fenoles en el aceite</span></p>
             </article>
-            <article class="callout callout--warning">
-              <h4>Calor sobre el aceite terminado</h4>
-              <p>Calentar el aceite ya extraído durante mucho tiempo <strong>degrada</strong> los fenoles. Un estudio mexicano [2] observó que, a 100 y 120 °C, los fenoles ya no se detectaban a las 48 horas y los flavonoides desaparecían a las 24 horas.</p>
+            <article class="trap-card trap-card--bad">
+              <div class="trap-card__top">
+                <span class="trap-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+                <span class="tag tag--propaganda" data-i18n="calor.trapBadTag">Sobre el aceite terminado</span>
+              </div>
+              <h4 class="trap-card__title" data-i18n="calor.trapBadTitle">80–120 °C durante mucho tiempo</h4>
+              <p class="trap-card__text" data-i18n="calor.trapBadText">Calentar el aceite ya extraído durante mucho tiempo degrada los fenoles y oxida el aceite [2].</p>
+              <p class="trap-card__result"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg><span data-i18n="calor.trapBadResult">Menos fenoles, más oxidación</span></p>
             </article>
           </div>
-          <p class="trap__lesson">Si solo calientas un CECO para secarlo, puedes eliminar el agua, pero no esperes que aumenten los fenoles. Para mejorar fenoles hay que reproducir la extracción en caliente desde la emulsión completa, no un simple secado posterior.</p>
+          <p class="trap-panel__note" data-i18n="calor.trapNote">Por eso, si tienes un CECO con humedad y solo lo calientas para secarlo, puedes eliminar el agua, pero no esperes que aumenten los fenoles: lo más probable es que disminuyan o se degraden. Para mejorar fenoles hay que reproducir la extracción en caliente desde la emulsión de coco completa, no un simple secado posterior del aceite frío ya separado.</p>
         </div>
 
-        <div class="callout callout--evidence">
-          <h3>Lo que añade el segundo estudio</h3>
-          <p>El estudio [2] no compara CECO contra HECO; aporta evidencia complementaria. Evaluó aceites artesanales obtenidos calentando pulpa de coco a cerca de 100 °C durante 15 minutos: tenían 60,04 ± 4,10 y 78,00 ± 6,20 mg eq. ácido gálico/100 g de aceite, frente a 3,00 ± 0,30 mg/100 g del aceite comercial. También mostraron mayor estabilidad oxidativa, con cambios menos importantes en índice de peróxidos, ácidos grasos libres, K₂₃₂, K₂₇₀ y ángulo matiz [2].</p>
-          <p class="callout__note">Cuidado con las comparaciones: [2] no es un estudio CECO vs HECO. Citarlo como si probara exactamente lo mismo sería otro tipo de propaganda.</p>
-        </div>
-
-        <div class="propaganda-block">
-          <h3>Lo propagandístico sobre el calor</h3>
-          <ul class="propaganda-list">
-            <li><span class="tag tag--propaganda">Propaganda</span> Decir que «el calor destruye todo» es falso para el aceite de coco: sus fenoles son relativamente estables al calor durante la extracción [1].</li>
-            <li><span class="tag tag--propaganda">Propaganda</span> Decir que «el aceite crudo o prensado en frío es superior» no tiene respaldo claro; de hecho, puede tener menos antioxidantes [1].</li>
-            <li><span class="tag tag--propaganda">Propaganda</span> Decir que «el aceite caliente es mejor en todos los sentidos» también es exagerado: no hay ensayos clínicos en humanos que demuestren superioridad sanitaria del HECO frente al CECO.</li>
-          </ul>
+        <div class="myths-block">
+          <h3 class="subtitle subtitle--light" data-i18n="calor.mythsTitle">Lo propagandístico sobre el calor</h3>
+          <div class="myths-grid">
+            <article class="myth-card">
+              <p class="myth-card__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="calor.mythLabel">Mito</span></p>
+              <h4 class="myth-card__claim" data-i18n="calor.myth1Claim">«El calor destruye todo»</h4>
+              <p class="myth-card__fact" data-i18n="calor.myth1Fact">Falso para el aceite de coco: sus fenoles son relativamente estables al calor durante la extracción [1].</p>
+            </article>
+            <article class="myth-card">
+              <p class="myth-card__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="calor.mythLabel">Mito</span></p>
+              <h4 class="myth-card__claim" data-i18n="calor.myth2Claim">«El aceite crudo o prensado en frío es superior»</h4>
+              <p class="myth-card__fact" data-i18n="calor.myth2Fact">No tiene respaldo claro; de hecho, puede tener menos antioxidantes [1].</p>
+            </article>
+            <article class="myth-card">
+              <p class="myth-card__label"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg><span data-i18n="calor.mythLabel">Mito</span></p>
+              <h4 class="myth-card__claim" data-i18n="calor.myth3Claim">«El aceite caliente es mejor en todos los sentidos»</h4>
+              <p class="myth-card__fact" data-i18n="calor.myth3Fact">También es exagerado: no hay ensayos clínicos en humanos que demuestren superioridad sanitaria del HECO frente al CECO.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--white" id="testa" aria-labelledby="testa-title">
-      <div class="wrap">
+    <!-- ===================== 04 LA TESTA DEL COCO ===================== -->
+    <section class="section section--testa" id="testa" aria-labelledby="testa-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">04 · La testa del coco</p>
-          <h2 id="testa-title">Esa película marrón que casi nadie menciona</h2>
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">04</span><span data-i18n="testa.kicker">La testa del coco</span></p>
+            <h2 class="section-title" id="testa-title" data-i18n="testa.title">La película marrón que casi nadie mira</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="testa.lead">Entre la cáscara dura y la pulpa blanca hay una piel fina, muy rica en fenoles. Pesa poco, pero cambia las cuentas. Quitarla no mejora el aceite: lo empobrece, sobre todo si se extrae en caliente.</p>
+          </div>
         </header>
-        <p class="section-lead">Imagina un coco partido por la mitad: primero está la cáscara dura y fibrosa; dentro, la pulpa blanca. Entre ambas hay una película marrón fina, parecida a una piel. Esa es la <strong>testa del coco</strong>.</p>
 
-        <div class="split">
-          <figure class="figure-card">
-            <img src="assets/img/coconut-testa.jpg" width="1280" height="960" alt="Cocos secos (copra) con la capa marrón de la testa cubriendo la pulpa." loading="lazy" decoding="async">
-            <figcaption><strong>Testa.</strong> La capa marrón que cubre la pulpa seca (copra); no es la cáscara dura. En los estudios aparece como <abbr title="coconut testa">CT</abbr>. Foto: Rajesh dangi · CC BY 2.5.</figcaption>
+        <div class="testa-anatomy">
+          <figure class="photo-card photo-card--testa">
+            <div class="photo-card__frame photo-card__frame--landscape">
+              <img src="assets/img/coconut-testa.webp" width="1280" height="960" alt="Cocos secos (copra) apilados, cubiertos por la capa marrón y fibrosa de la testa" data-i18n-alt="testa.imgAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="photo-card__caption">
+              <span class="photo-card__text" data-i18n="testa.imgCaption">Testa. La capa marrón que cubre la pulpa seca (copra); no es la cáscara dura. En los estudios aparece como CT (coconut testa).</span>
+              <span class="photo-card__credit"><span data-i18n="intro.creditBy">Foto:</span> <a href="https://commons.wikimedia.org/wiki/File:Copra_full.JPG" target="_blank" rel="noopener noreferrer">Rajesh dangi</a> · <a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="noopener noreferrer">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Copra_full.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+            </figcaption>
           </figure>
-          <div class="prose">
-            <h3>Qué es y por qué importa</h3>
-            <p>No es la cáscara dura ni la pulpa blanca: es la cubierta marrón que envuelve la carne del coco. En la imagen, la testa es la capa marrón que cubre la pulpa seca (copra). Aunque pesa poco, la testa es muy rica en fenoles.</p>
-            <p>El estudio [1] reporta el contenido fenólico de tres componentes:</p>
-            <ul class="data-points">
-              <li><strong>WK</strong> (pulpa blanca): 55 ± 8 mg/kg.</li>
-              <li><strong>CT</strong> (testa del coco): 3976 ± 28 mg/kg.</li>
-              <li><strong>CW</strong> (agua de coco): 130 ± 3 mg/kg.</li>
+
+          <div class="testa-copy">
+            <h3 class="subtitle" data-i18n="testa.h3">Anatomía de un coco, en tres capas</h3>
+            <p class="prose" data-i18n="testa.p1">Imagina un coco partido por la mitad: primero está la cáscara dura y fibrosa; dentro, la pulpa blanca. Entre esa cáscara y la pulpa hay una película marrón fina, parecida a una piel. Esa es la testa del coco. No es la cáscara dura ni la pulpa blanca: es la cubierta fina que envuelve la carne del coco. En los estudios suele aparecer como CT (coconut testa). En la imagen, la testa es la capa marrón que cubre la pulpa seca (copra).</p>
+            <ul class="anatomy-list">
+              <li class="anatomy-item anatomy-item--shell">
+                <span class="anatomy-item__swatch" aria-hidden="true"></span>
+                <div>
+                  <h4 class="anatomy-item__title" data-i18n="testa.anatShellTitle">Cáscara</h4>
+                  <p class="anatomy-item__text" data-i18n="testa.anatShellText">Dura y fibrosa. Envuelve el coco por fuera; no es la testa.</p>
+                </div>
+              </li>
+              <li class="anatomy-item anatomy-item--testa">
+                <span class="anatomy-item__swatch" aria-hidden="true"></span>
+                <div>
+                  <h4 class="anatomy-item__title" data-i18n="testa.anatTestaTitle">Testa · CT</h4>
+                  <p class="anatomy-item__text" data-i18n="testa.anatTestaText">Película marrón fina entre la cáscara y la pulpa. Muy rica en fenoles.</p>
+                </div>
+              </li>
+              <li class="anatomy-item anatomy-item--pulp">
+                <span class="anatomy-item__swatch" aria-hidden="true"></span>
+                <div>
+                  <h4 class="anatomy-item__title" data-i18n="testa.anatPulpTitle">Pulpa blanca · WK</h4>
+                  <p class="anatomy-item__text" data-i18n="testa.anatPulpText">La carne del coco. El agua de coco se abrevia CW.</p>
+                </div>
+              </li>
             </ul>
-            <p>La testa es muy rica en fenoles, pero representa poca masa del coco. Por eso, quitar la CT reduce los fenoles, sobre todo en HECO.</p>
-            <div class="callout callout--gold">
-              <p><strong>Quitar la testa no mejora los fenoles: los disminuye.</strong> En HECO, pasar de la mezcla WK + CT + CW a WK + CW baja los fenoles de 449 a 358 mg/kg, aproximadamente un 20 % menos [1]. En CECO el efecto es mínimo.</p>
-            </div>
+            <p class="inline-callout"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg><span data-i18n="testa.callout">Aunque pesa poco, la testa es muy rica en fenoles.</span></p>
           </div>
         </div>
 
-        <div class="chart-grid">
-          <figure class="chart-card" id="grafica-2">
+        <div class="data-duo">
+          <figure class="chart-card" id="grafica-2" data-chart-figure="c2" aria-labelledby="chart-2-title">
             <div class="chart-card__head">
-              <h3>Fenoles por componente del coco</h3>
-              <p class="chart-card__note">CT concentra más fenoles, pero representa poca masa. Fuente: [1].</p>
+              <p class="fig-label"><span data-i18n="charts.figure">Gráfica</span> <span>2</span></p>
+              <h3 class="chart-title" id="chart-2-title" data-i18n="charts.c2.title">Fenoles por componente del coco (mg/kg, escala logarítmica)</h3>
             </div>
-            <div class="chart-frame">
-              <div class="chart-canvas">
-                <canvas id="chart-componentes" role="img" aria-label="Gráfica de barras horizontales en escala logarítmica: WK 55, CT 3976 y CW 130 miligramos por kilo. CT tiene la concentración más alta." aria-describedby="grafica-2-desc">WK: 55 mg/kg. CT: 3976 mg/kg. CW: 130 mg/kg.</canvas>
-              </div>
-              <p class="chart-fallback" hidden>No se pudo cargar la gráfica. Los datos están en la tabla inferior.</p>
+            <p class="chart-desc" id="chart-2-desc" data-i18n="charts.c2.desc">Barras horizontales en escala logarítmica: pulpa blanca (WK) 55 mg/kg, testa (CT) 3976 mg/kg y agua de coco (CW) 130 mg/kg. La testa concentra más fenoles, pero representa poca masa del coco.</p>
+            <div class="chart-stage" data-chart-stage="c2">
+              <canvas id="chart-2" role="img" aria-label="Gráfica de barras horizontales en escala logarítmica: WK 55, CT 3976 y CW 130 mg/kg. Fuente [1]." data-i18n-aria-label="charts.c2.aria" aria-describedby="chart-2-desc"></canvas>
             </div>
-            <details class="chart-data">
-              <summary>Ver datos de la gráfica 2 en tabla</summary>
-              <div class="table-wrap">
-                <table>
-                  <caption>Datos de la gráfica 2</caption>
-                  <thead><tr><th scope="col">Componente</th><th scope="col" class="num">Fenoles (mg/kg)</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="row">WK (pulpa blanca)</th><td class="num">55</td></tr>
-                    <tr><th scope="row">CT (testa)</th><td class="num">3976</td></tr>
-                    <tr><th scope="row">CW (agua de coco)</th><td class="num">130</td></tr>
-                  </tbody>
-                </table>
+            <div class="chart-fallback" data-chart-fallback="c2" role="region" aria-label="Tabla alternativa de la gráfica 2">
+                <table class="fallback-table"><caption>Tabla alternativa · Gráfica 2. Fenoles por componente (mg/kg)</caption><thead><tr><th scope="col">Componente</th><th scope="col">Fenoles (mg/kg)</th></tr></thead><tbody><tr><th scope="row">WK · pulpa blanca</th><td>55</td></tr><tr><th scope="row">CT · testa</th><td>3976</td></tr><tr><th scope="row">CW · agua de coco</th><td>130</td></tr></tbody><tfoot><tr><td colspan="2">Fuente: [1]. La gráfica usa escala logarítmica; la tabla muestra valores absolutos.</td></tr></tfoot></table>
               </div>
-            </details>
-            <figcaption id="grafica-2-desc">Fenoles por componente del coco en escala logarítmica. La concentración no es lo mismo que el aporte total: CT tiene alta concentración pero poca masa. Fuente: [1].</figcaption>
+            <p class="chart-note" data-i18n="charts.c2.note">CT concentra más fenoles, pero representa poca masa. Fuente [1].</p>
           </figure>
 
           <div class="table-card">
-            <div class="table-wrap" role="region" aria-label="Tabla 2. Fenoles por componente del coco" tabindex="0">
-              <table>
-                <caption>Tabla 2. Fenoles por componente del coco</caption>
+            <div class="table-scroll" role="region" aria-label="Tabla 2: fenoles por componente del coco" data-i18n-aria-label="testa.table2.region" tabindex="0">
+              <table class="data-table">
+                <caption data-i18n="testa.table2.caption">Tabla 2. Fenoles por componente del coco</caption>
                 <thead>
                   <tr>
-                    <th scope="col">Componente</th>
-                    <th scope="col" class="num">Fenoles (mg/kg)</th>
+                    <th scope="col" data-i18n="testa.table2.thComponente">Componente</th>
+                    <th scope="col" class="num" data-i18n="testa.table2.thFenoles">Fenoles (mg/kg)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">WK (pulpa blanca)</th><td class="num">55 ± 8</td></tr>
-                  <tr><th scope="row">CT (testa)</th><td class="num">3976 ± 28</td></tr>
-                  <tr><th scope="row">CW (agua de coco)</th><td class="num">130 ± 3</td></tr>
+                  <tr>
+                    <th scope="row"><span data-i18n="testa.table2.wk">WK · pulpa blanca</span></th>
+                    <td class="num">55 ± 8</td>
+                  </tr>
+                  <tr class="row--highlight">
+                    <th scope="row"><span data-i18n="testa.table2.ct">CT · testa</span></th>
+                    <td class="num">3976 ± 28</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span data-i18n="testa.table2.cw">CW · agua de coco</span></th>
+                    <td class="num">130 ± 3</td>
+                  </tr>
                 </tbody>
-                <tfoot>
-                  <tr><td colspan="2">Fuente: [1]. CT tiene alta concentración, pero poca masa.</td></tr>
-                </tfoot>
               </table>
             </div>
+            <p class="table-note" data-i18n="testa.table2.note">Fuente: [1]. Nota: CT tiene alta concentración pero poca masa.</p>
           </div>
         </div>
 
-        <div class="table-card table-card--spaced">
-          <div class="table-wrap" role="region" aria-label="Tabla 3. Mezclas de endospermo" tabindex="0">
-            <table>
-              <caption>Tabla 3. Mezclas de endospermo</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Mezcla</th>
-                  <th scope="col" class="num">CECO (mg/kg)</th>
-                  <th scope="col" class="num">HECO (mg/kg)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">WK</th><td class="num">62 ± 2</td><td class="num">78 ± 2</td></tr>
-                <tr><th scope="row">WK + CT</th><td class="num">64 ± 2</td><td class="num">250 ± 4</td></tr>
-                <tr><th scope="row">WK + CW</th><td class="num">65 ± 3</td><td class="num">358 ± 4</td></tr>
-                <tr><th scope="row">WK + CT + CW</th><td class="num">66 ± 3</td><td class="num">449 ± 4</td></tr>
-              </tbody>
-              <tfoot>
-                <tr><td colspan="3">Fuente: [1]. WK = pulpa blanca; CT = testa; CW = agua de coco.</td></tr>
-              </tfoot>
-            </table>
+        <div class="blend-block">
+          <div class="blend-block__head">
+            <p class="mini-label" data-i18n="testa.blendLabel">El experimento de las mezclas</p>
+            <h3 class="subtitle" data-i18n="testa.blendTitle">¿Y si quitamos la testa?</h3>
+            <p class="prose" data-i18n="testa.blendIntro">La testa es muy rica en fenoles, pero representa poca masa del coco. Por eso, quitar la CT reduce los fenoles, sobre todo en HECO. Estas son las cuatro mezclas de endospermo estudiadas en [1].</p>
+          </div>
+          <div class="blend-grid">
+            <div class="table-card">
+              <div class="table-scroll" role="region" aria-label="Tabla 3: mezclas de endospermo" data-i18n-aria-label="testa.table3.region" tabindex="0">
+                <table class="data-table">
+                  <caption data-i18n="testa.table3.caption">Tabla 3. Fenoles en mezclas de endospermo (mg/kg)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="testa.table3.thMezcla">Mezcla</th>
+                      <th scope="col" class="num">CECO</th>
+                      <th scope="col" class="num">HECO</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">WK</th>
+                      <td class="num">62 ± 2</td>
+                      <td class="num">78 ± 2</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">WK + CT</th>
+                      <td class="num">64 ± 2</td>
+                      <td class="num">250 ± 4</td>
+                    </tr>
+                    <tr class="row--highlight">
+                      <th scope="row">WK + CW</th>
+                      <td class="num">65 ± 3</td>
+                      <td class="num">358 ± 4</td>
+                    </tr>
+                    <tr class="row--highlight">
+                      <th scope="row">WK + CT + CW</th>
+                      <td class="num">66 ± 3</td>
+                      <td class="num cell--heco">449 ± 4</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note" data-i18n="testa.table3.note">Fuente: [1]. WK: pulpa blanca; CT: testa; CW: agua de coco. CECO: extracción en frío; HECO: extracción en caliente.</p>
+            </div>
+
+            <aside class="insight-card">
+              <p class="insight-card__label" data-i18n="testa.insightLabel">El dato que importa</p>
+              <p class="insight-card__number">−20 %</p>
+              <p class="insight-card__text" data-i18n="testa.insightText">es lo que baja el HECO al retirar la testa: de 449 a 358 mg/kg [1]. En CECO el efecto es mínimo: de 66 a 65 mg/kg.</p>
+              <blockquote class="insight-card__quote">
+                <svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg>
+                <p data-i18n="testa.insightQuote">Quitar la testa no mejora los fenoles; los disminuye, especialmente en extracción en caliente.</p>
+              </blockquote>
+            </aside>
           </div>
         </div>
-
-        <p class="section-note"><strong>Limitación:</strong> estos datos provienen de un estudio [1] y describen un efecto medido en condiciones experimentales. No demuestran por sí solos un beneficio clínico en personas.</p>
       </div>
     </section>
 
-    <section class="section section--cream" id="segundo-estudio" aria-labelledby="estudio-title">
-      <div class="wrap">
+    <!-- ===================== 05 SEGUNDO ESTUDIO ===================== -->
+    <section class="section section--estudio" id="segundo-estudio" aria-labelledby="estudio-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">05 · El segundo estudio</p>
-          <h2 id="estudio-title">Calor controlado en aceites artesanales: lo que añade [2]</h2>
-        </header>
-        <p class="section-lead">El estudio mexicano de Elodio-Policarpo y colaboradores [2] no compara CECO contra HECO. Aporta evidencia complementaria sobre estabilidad térmica y efecto del calentamiento en aceites ya elaborados.</p>
-
-        <div class="split">
-          <div class="prose">
-            <h3>Qué evaluó</h3>
-            <p>Evaluó aceites vírgenes de coco de dos cultivares crecidos en Guerrero, México: <strong>AVCHM</strong> (Híbrido Mapan) y <strong>AVCAP</strong> (Alto del Pacífico), frente a un aceite comercial <strong>AVCC</strong>.</p>
-            <p>Los aceites artesanales se obtuvieron calentando pulpa de coco a cerca de 100 °C durante 15 minutos. Mostraron más fenoles y mejor estabilidad oxidativa que el aceite comercial, con cambios menos importantes en índice de peróxidos, ácidos grasos libres, K₂₃₂, K₂₇₀ y ángulo matiz [2].</p>
-            <div class="callout callout--warning">
-              <p><strong>Pero atención:</strong> es un estudio sobre estabilidad térmica y composición de aceites artesanales frente a uno comercial. No es una comparación directa CECO vs HECO ni un ensayo clínico.</p>
-            </div>
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">05</span><span data-i18n="estudio.kicker">Lo que dice el segundo estudio</span></p>
+            <h2 class="section-title" id="estudio-title" data-i18n="estudio.title">El otro calor: cuando el aceite ya está hecho</h2>
           </div>
-          <figure class="figure-card figure-card--tall">
-            <img src="assets/img/coconut-oil-extraction.jpg" width="768" height="1024" alt="Persona operando una máquina artesanal de extracción de aceite de coco." loading="lazy" decoding="async">
-            <figcaption><strong>Extracción artesanal.</strong> La imagen ilustra el proceso; no representa literalmente el montaje del estudio [2]. Foto: Tracy Hunter · CC BY 2.0.</figcaption>
-          </figure>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="estudio.lead">El estudio mexicano [2] no compara CECO contra HECO. Aporta evidencia complementaria sobre la estabilidad térmica de aceites ya elaborados y sobre aceites artesanales. Y ahí el calor juega un papel distinto.</p>
+          </div>
+        </header>
+
+        <div class="study-lead">
+          <p class="prose prose--large" data-i18n="estudio.p1">Aceites artesanales obtenidos calentando pulpa de coco a cerca de 100 °C durante 15 minutos tenían 60,04 ± 4,10 y 78,00 ± 6,20 mg eq. ácido gálico/100 g de aceite para Híbrido Mapan y Alto del Pacífico, frente a 3,00 ± 0,30 mg/100 g del aceite comercial [2]. También mostraron mayor estabilidad oxidativa que el comercial, con cambios menos importantes en índice de peróxidos, ácidos grasos libres, K₂₃₂, K₂₇₀ y ángulo matiz [2].</p>
+          <aside class="study-lead__aside">
+            <p class="mini-label" data-i18n="estudio.asideLabel">Para no confundir fuentes</p>
+            <p class="study-lead__note" data-i18n="estudio.asideText">[1] compara CECO con HECO. [2] estudia la estabilidad térmica de aceites ya elaborados y de dos aceites artesanales frente a uno comercial. No son el mismo experimento.</p>
+          </aside>
         </div>
 
-        <div class="chart-grid">
-          <figure class="chart-card" id="grafica-3">
+        <div class="data-duo data-duo--study">
+          <figure class="chart-card" id="grafica-3" data-chart-figure="c3" aria-labelledby="chart-3-title">
             <div class="chart-card__head">
-              <h3>Fenoles totales en aceites del segundo estudio</h3>
-              <p class="chart-card__note">Aceites artesanales vs comercial. Fuente: [2].</p>
+              <p class="fig-label"><span data-i18n="charts.figure">Gráfica</span> <span>3</span></p>
+              <h3 class="chart-title" id="chart-3-title" data-i18n="charts.c3.title">Fenoles totales (mg eq ácido gálico/100 g aceite)</h3>
             </div>
-            <div class="chart-frame">
-              <div class="chart-canvas">
-                <canvas id="chart-segundo-estudio" role="img" aria-label="Gráfica de barras: AVCC 3.00, AVCHM 60.04 y AVCAP 78.00 miligramos equivalentes de ácido gálico por 100 gramos de aceite." aria-describedby="grafica-3-desc">AVCC: 3.00. AVCHM: 60.04. AVCAP: 78.00 mg eq AG/100 g.</canvas>
-              </div>
-              <p class="chart-fallback" hidden>No se pudo cargar la gráfica. Los datos están en la tabla inferior.</p>
+            <p class="chart-desc" id="chart-3-desc" data-i18n="charts.c3.desc">Barras verticales: AVCC comercial 3,00; AVCHM Híbrido Mapan 60,04; AVCAP Alto del Pacífico 78,00 mg eq ácido gálico/100 g aceite.</p>
+            <div class="chart-legend chart-legend--stack">
+              <span class="legend-item"><i class="legend-dot legend-dot--brownlight" aria-hidden="true"></i><span data-i18n="charts.c3.legAvcc">AVCC · comercial</span></span>
+              <span class="legend-item"><i class="legend-dot legend-dot--gold" aria-hidden="true"></i><span data-i18n="charts.c3.legAvchm">AVCHM · Híbrido Mapan</span></span>
+              <span class="legend-item"><i class="legend-dot legend-dot--green" aria-hidden="true"></i><span data-i18n="charts.c3.legAvcap">AVCAP · Alto del Pacífico</span></span>
             </div>
-            <details class="chart-data">
-              <summary>Ver datos de la gráfica 3 en tabla</summary>
-              <div class="table-wrap">
-                <table>
-                  <caption>Datos de la gráfica 3</caption>
-                  <thead><tr><th scope="col">Aceite</th><th scope="col" class="num">Fenoles (mg eq AG/100 g)</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="row">AVCC</th><td class="num">3.00</td></tr>
-                    <tr><th scope="row">AVCHM</th><td class="num">60.04</td></tr>
-                    <tr><th scope="row">AVCAP</th><td class="num">78.00</td></tr>
-                  </tbody>
-                </table>
+            <div class="chart-stage" data-chart-stage="c3">
+              <canvas id="chart-3" role="img" aria-label="Gráfica de barras: fenoles totales, AVCC 3,00; AVCHM 60,04 y AVCAP 78,00 mg eq ácido gálico por 100 g de aceite. Fuente [2]." data-i18n-aria-label="charts.c3.aria" aria-describedby="chart-3-desc"></canvas>
+            </div>
+            <div class="chart-fallback" data-chart-fallback="c3" role="region" aria-label="Tabla alternativa de la gráfica 3">
+                <table class="fallback-table"><caption>Tabla alternativa · Gráfica 3. Fenoles totales (mg eq ácido gálico/100 g)</caption><thead><tr><th scope="col">Aceite</th><th scope="col">Fenoles (mg eq AG/100 g)</th></tr></thead><tbody><tr><th scope="row">AVCC · comercial</th><td>3,00</td></tr><tr><th scope="row">AVCHM · Híbrido Mapan</th><td>60,04</td></tr><tr><th scope="row">AVCAP · Alto del Pacífico</th><td>78,00</td></tr></tbody><tfoot><tr><td colspan="2">Fuente: [2]. AG: ácido gálico.</td></tr></tfoot></table>
               </div>
-            </details>
-            <figcaption id="grafica-3-desc">Fenoles totales en aceites del segundo estudio. AVCC = comercial; AVCHM = Híbrido Mapan; AVCAP = Alto del Pacífico. Fuente: [2].</figcaption>
+            <p class="chart-note" data-i18n="charts.c3.note">Aceites artesanales frente a comercial. Fuente [2].</p>
           </figure>
 
           <div class="table-card">
-            <div class="table-wrap" role="region" aria-label="Tabla 4. Fenoles y flavonoides en aceites del segundo estudio" tabindex="0">
-              <table>
-                <caption>Tabla 4. Fenoles y flavonoides en aceites del segundo estudio</caption>
+            <div class="table-scroll" role="region" aria-label="Tabla 4: fenoles y flavonoides en aceites del segundo estudio" data-i18n-aria-label="estudio.table4.region" tabindex="0">
+              <table class="data-table data-table--study">
+                <caption data-i18n="estudio.table4.caption">Tabla 4. Fenoles y flavonoides en aceites del segundo estudio</caption>
                 <thead>
                   <tr>
-                    <th scope="col">Aceite</th>
-                    <th scope="col" class="num">Fenoles (mg eq AG/100 g)</th>
-                    <th scope="col" class="num">Flavonoides (mg eq catequina/100 g)</th>
+                    <th scope="col" data-i18n="estudio.table4.thAceite">Aceite</th>
+                    <th scope="col" class="num" data-i18n="estudio.table4.thFenoles">Fenoles (mg eq AG/100 g)</th>
+                    <th scope="col" class="num" data-i18n="estudio.table4.thFlavonoides">Flavonoides (mg eq catequina/100 g)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">AVCC comercial</th><td class="num">3.00 ± 0.30</td><td class="num">No detectados</td></tr>
-                  <tr><th scope="row">AVCHM Híbrido Mapan</th><td class="num">60.04 ± 4.10</td><td class="num">88.68 ± 2.55</td></tr>
-                  <tr><th scope="row">AVCAP Alto del Pacífico</th><td class="num">78.00 ± 6.20</td><td class="num">122.02 ± 14.74</td></tr>
+                  <tr>
+                    <th scope="row"><span data-i18n="estudio.table4.avcc">AVCC · comercial</span></th>
+                    <td class="num">3.00 ± 0.30</td>
+                    <td class="num cell--nodetect" data-i18n="estudio.table4.notDetected">No detectados</td>
+                  </tr>
+                  <tr class="row--highlight">
+                    <th scope="row"><span data-i18n="estudio.table4.avchm">AVCHM · Híbrido Mapan</span></th>
+                    <td class="num">60.04 ± 4.10</td>
+                    <td class="num">88.68 ± 2.55</td>
+                  </tr>
+                  <tr class="row--highlight">
+                    <th scope="row"><span data-i18n="estudio.table4.avcap">AVCAP · Alto del Pacífico</span></th>
+                    <td class="num">78.00 ± 6.20</td>
+                    <td class="num">122.02 ± 14.74</td>
+                  </tr>
                 </tbody>
-                <tfoot>
-                  <tr><td colspan="3">Fuente: [2]. AVCC = aceite comercial; AVCHM = Híbrido Mapan; AVCAP = Alto del Pacífico.</td></tr>
-                </tfoot>
               </table>
             </div>
+            <p class="table-note" data-i18n="estudio.table4.note">Fuente: [2]. AVCC: aceite comercial; AVCHM: Híbrido Mapan; AVCAP: Alto del Pacífico. AG: ácido gálico.</p>
           </div>
         </div>
 
-        <div class="chart-grid">
-          <figure class="chart-card" id="grafica-4">
-            <div class="chart-card__head">
-              <h3>Reducción de fenoles por calentamiento</h3>
-              <p class="chart-card__note">Calentar el aceite ya elaborado degrada fenoles. Fuente: [2].</p>
-            </div>
-            <div class="chart-frame">
-              <div class="chart-canvas">
-                <canvas id="chart-reduccion" role="img" aria-label="Gráfica de barras agrupadas: a 80 grados durante 5 días, reducción de 53.29 por ciento en AVCHM y 64.10 por ciento en AVCAP; a 100 o 120 grados durante 24 horas, reducción de 40 por ciento en AVCC, 47 por ciento en AVCHM y 48 por ciento en AVCAP." aria-describedby="grafica-4-desc">AVCHM: 53.29 %. AVCAP: 64.10 %. AVCC: 40 %. AVCHM: 47 %. AVCAP: 48 %.</canvas>
-              </div>
-              <p class="chart-fallback" hidden>No se pudo cargar la gráfica. Los datos están en la tabla inferior.</p>
-            </div>
-            <details class="chart-data">
-              <summary>Ver datos de la gráfica 4 en tabla</summary>
-              <div class="table-wrap">
-                <table>
-                  <caption>Datos de la gráfica 4</caption>
-                  <thead><tr><th scope="col">Condición</th><th scope="col">Aceite</th><th scope="col" class="num">Reducción (%)</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="rowgroup" rowspan="2">80 °C · 5 días</th><td>AVCHM</td><td class="num">53.29</td></tr>
-                    <tr><td>AVCAP</td><td class="num">64.10</td></tr>
-                    <tr><th scope="rowgroup" rowspan="3">100/120 °C · 24 h</th><td>AVCC</td><td class="num">40</td></tr>
-                    <tr><td>AVCHM</td><td class="num">47</td></tr>
-                    <tr><td>AVCAP</td><td class="num">48</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </details>
-            <figcaption id="grafica-4-desc">Reducción de fenoles por calentamiento en aceites ya elaborados. A 80 °C durante 5 días y a 100/120 °C durante 24 horas. Fuente: [2].</figcaption>
-          </figure>
-
-          <div class="callout callout--evidence callout--tall">
-            <h3>Cómo leer esta gráfica</h3>
-            <p>La reducción porcentual resume cuánto cayeron los fenoles respecto de su valor inicial en cada condición. No es un dato clínico: es una medida de degradación química durante el almacenamiento térmico.</p>
-            <p>El estudio [2] también reporta que, a 100 y 120 °C, los fenoles ya no se detectaban a las 48 horas, y que los flavonoides desaparecían a las 24 horas.</p>
-            <p class="callout__note">No confundir esta evidencia con la extracción en caliente de [1]: aquí el calor se aplica al aceite ya elaborado.</p>
+        <div class="fatty-block">
+          <div class="fatty-block__copy">
+            <p class="mini-label" data-i18n="estudio.fattyLabel">Perfil de ácidos grasos</p>
+            <h3 class="subtitle" data-i18n="estudio.fattyTitle">El láurico sigue ahí</h3>
+            <p class="prose" data-i18n="estudio.fattyP1">Entre los ácidos grasos seleccionados, el láurico es el mayoritario en los tres aceites: 44,79 % en AVCC, 46,60 % en AVCHM y 49,85 % en AVCAP. El comercial presenta 0,44 % de ácido trans oleico; en los artesanales no se detectó (nd) [2].</p>
+            <p class="prose" data-i18n="estudio.fattyP2">La tabla muestra solo ácidos grasos seleccionados. No es un perfil completo, pero sirve para ver que la identidad lipídica del aceite de coco no desaparece en los aceites artesanales.</p>
           </div>
-        </div>
-
-        <div class="table-grid">
           <div class="table-card">
-            <div class="table-wrap" role="region" aria-label="Tabla 5. Ácidos grasos seleccionados" tabindex="0">
-              <table>
-                <caption>Tabla 5. Ácidos grasos seleccionados (%)</caption>
+            <div class="table-scroll" role="region" aria-label="Tabla 5: ácidos grasos seleccionados" data-i18n-aria-label="estudio.table5.region" tabindex="0">
+              <table class="data-table">
+                <caption data-i18n="estudio.table5.caption">Tabla 5. Ácidos grasos seleccionados (%)</caption>
                 <thead>
                   <tr>
-                    <th scope="col">Ácido</th>
+                    <th scope="col" data-i18n="estudio.table5.thAcido">Ácido</th>
                     <th scope="col" class="num">AVCC</th>
                     <th scope="col" class="num">AVCHM</th>
                     <th scope="col" class="num">AVCAP</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">Láurico C12:0</th><td class="num">44.79</td><td class="num">46.60</td><td class="num">49.85</td></tr>
-                  <tr><th scope="row">Mirístico C14:0</th><td class="num">19.08</td><td class="num">19.25</td><td class="num">18.12</td></tr>
-                  <tr><th scope="row">Oleico C18:1</th><td class="num">6.77</td><td class="num">6.72</td><td class="num">4.30</td></tr>
-                  <tr><th scope="row">Trans oleico</th><td class="num">0.44</td><td class="num">nd</td><td class="num">nd</td></tr>
+                  <tr>
+                    <th scope="row" data-i18n="estudio.table5.laurico">Láurico C12:0</th>
+                    <td class="num">44.79</td>
+                    <td class="num">46.60</td>
+                    <td class="num cell--heco">49.85</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="estudio.table5.miristico">Mirístico C14:0</th>
+                    <td class="num">19.08</td>
+                    <td class="num">19.25</td>
+                    <td class="num">18.12</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="estudio.table5.oleico">Oleico C18:1</th>
+                    <td class="num">6.77</td>
+                    <td class="num">6.72</td>
+                    <td class="num">4.30</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="estudio.table5.trans">Trans oleico</th>
+                    <td class="num cell--warn">0.44</td>
+                    <td class="num">nd</td>
+                    <td class="num">nd</td>
+                  </tr>
                 </tbody>
-                <tfoot>
-                  <tr><td colspan="4">Fuente: [2]. nd = no detectado.</td></tr>
-                </tfoot>
               </table>
             </div>
+            <p class="table-note" data-i18n="estudio.table5.note">Fuente: [2]. nd: no detectado. Solo se muestran ácidos grasos seleccionados.</p>
+          </div>
+        </div>
+
+        <div class="thermal-block">
+          <div class="thermal-block__head">
+            <p class="mini-label mini-label--warn" data-i18n="estudio.thermalLabel">Calor prolongado sobre el aceite terminado</p>
+            <h3 class="subtitle" data-i18n="estudio.thermalTitle">Cuando el calor se prolonga, los fenoles caen</h3>
+          </div>
+          <div class="thermal-grid">
+            <figure class="chart-card" id="grafica-4" data-chart-figure="c4" aria-labelledby="chart-4-title">
+              <div class="chart-card__head">
+                <p class="fig-label"><span data-i18n="charts.figure">Gráfica</span> <span>4</span></p>
+                <h3 class="chart-title" id="chart-4-title" data-i18n="charts.c4.title">Reducción de fenoles por calentamiento (%)</h3>
+              </div>
+              <p class="chart-desc" id="chart-4-desc" data-i18n="charts.c4.desc">Barras agrupadas: a 80 °C durante 5 días, AVCHM 53,29 % y AVCAP 64,10 %; a 100/120 °C durante 24 horas, AVCC 40 %, AVCHM 47 % y AVCAP 48 %. El estudio [2] no reporta AVCC a 80 °C.</p>
+              <div class="chart-legend">
+                <span class="legend-item"><i class="legend-dot legend-dot--brownlight" aria-hidden="true"></i><span data-i18n="charts.c4.s1">80 °C · 5 días</span></span>
+                <span class="legend-item"><i class="legend-dot legend-dot--green" aria-hidden="true"></i><span data-i18n="charts.c4.s2">100/120 °C · 24 h</span></span>
+              </div>
+              <div class="chart-stage" data-chart-stage="c4">
+                <canvas id="chart-4" role="img" aria-label="Gráfica de barras agrupadas: reducción de fenoles del 53,29 % y 64,10 % a 80 °C durante 5 días; 40 %, 47 % y 48 % a 100/120 °C durante 24 horas. Fuente [2]." data-i18n-aria-label="charts.c4.aria" aria-describedby="chart-4-desc"></canvas>
+              </div>
+              <div class="chart-fallback" data-chart-fallback="c4" role="region" aria-label="Tabla alternativa de la gráfica 4">
+                <table class="fallback-table"><caption>Tabla alternativa · Gráfica 4. Reducción de fenoles (%)</caption><thead><tr><th scope="col">Aceite</th><th scope="col">80 °C · 5 días</th><th scope="col">100/120 °C · 24 h</th></tr></thead><tbody><tr><th scope="row">AVCC</th><td>No reportado</td><td>40</td></tr><tr><th scope="row">AVCHM</th><td>53,29</td><td>47</td></tr><tr><th scope="row">AVCAP</th><td>64,10</td><td>48</td></tr></tbody><tfoot><tr><td colspan="3">Fuente: [2]. El estudio no reporta valor de AVCC a 80 °C; no se estima.</td></tr></tfoot></table>
+              </div>
+              <p class="chart-note" data-i18n="charts.c4.note">Calentar el aceite ya elaborado degrada fenoles. Fuente [2].</p>
+            </figure>
+
+            <div class="thermal-copy">
+              <p class="prose" data-i18n="estudio.thermalP1">Calentar el aceite ya extraído durante mucho tiempo degrada los fenoles. El estudio mexicano [2] mostró que al almacenar aceites de coco ya elaborados a 80–120 °C, los fenoles caen drásticamente: a 100 y 120 °C ya no se detectaban a las 48 horas, y los flavonoides desaparecían a las 24 horas.</p>
+              <div class="callout callout--warning callout--on-light">
+                <span class="callout__icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span>
+                <div>
+                  <p class="callout__title" data-i18n="estudio.missingTitle">Un dato que no está en la gráfica</p>
+                  <p class="callout__text" data-i18n="estudio.missingText">El estudio [2] reporta 80 °C durante 5 días solo para AVCHM y AVCAP. No hay un valor de AVCC en esa condición, así que no se inventó ni se dibujó.</p>
+                </div>
+              </div>
+              <div class="table-card">
+                <div class="table-scroll" role="region" aria-label="Tabla 6: índice de peróxidos durante calentamiento" data-i18n-aria-label="estudio.table6.region" tabindex="0">
+                  <table class="data-table">
+                    <caption data-i18n="estudio.table6.caption">Tabla 6. Índice de peróxidos durante calentamiento</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="estudio.table6.thAceite">Aceite</th>
+                        <th scope="col" class="num" data-i18n="estudio.table6.thRango">Rango IP (meq O₂/kg)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">AVCC</th>
+                        <td class="num">1.98–3.98</td>
+                      </tr>
+                      <tr class="row--highlight">
+                        <th scope="row">AVCHM</th>
+                        <td class="num">2.00–11.95</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">AVCAP</th>
+                        <td class="num">1.99–8.00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-note" data-i18n="estudio.table6.note">Fuente: [2]. Límite Codex para aceites vírgenes: 15 meq O₂/kg. Los tres rangos quedan por debajo de ese límite de referencia; el máximo más alto es el del AVCHM (11.95).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 06 ANTIOXIDANTES ===================== -->
+    <section class="section section--antiox" id="antioxidantes" aria-labelledby="antiox-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">06</span><span data-i18n="antiox.kicker">Antioxidantes</span></p>
+            <h2 class="section-title" id="antiox-title" data-i18n="antiox.title">Del laboratorio a la salud hay un trecho</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="antiox.lead">Los compuestos fenólicos neutralizan radicales libres. Que un aceite tenga más antioxidantes no significa, por sí solo, más salud. Entre una probeta y una consulta médica hay preguntas que la evidencia todavía no responde.</p>
+          </div>
+        </header>
+
+        <div class="antiox-top">
+          <div class="antiox-copy">
+            <h3 class="subtitle" data-i18n="antiox.h3">¿Qué son los compuestos fenólicos?</h3>
+            <p class="prose prose--large" data-i18n="antiox.p1">Los compuestos fenólicos son moléculas con grupos hidroxilo unidos a un anillo aromático. Suena técnico, pero la idea es simple: son sustancias que neutralizan radicales libres, esas moléculas inestables que dañan células, lípidos y ADN.</p>
+            <p class="prose" data-i18n="antiox.p2">En el aceite de coco se han identificado varios, entre otros [1]:</p>
+            <ul class="compound-chips" aria-label="Compuestos fenólicos identificados en el aceite de coco" data-i18n-aria-label="antiox.chipsAria">
+              <li data-i18n="antiox.comp1">ácido gálico</li>
+              <li data-i18n="antiox.comp2">catequina</li>
+              <li data-i18n="antiox.comp3">epigalocatequina</li>
+              <li data-i18n="antiox.comp4">ácido siríngico</li>
+              <li data-i18n="antiox.comp5">ácido ferúlico</li>
+            </ul>
+          </div>
+          <figure class="photo-card photo-card--lab">
+            <div class="photo-card__frame photo-card__frame--landscape">
+              <img src="assets/img/lab-antioxidants.webp" width="1280" height="854" alt="Mano enguantada sosteniendo un tubo de ensayo con una pequeña plántula verde en un laboratorio" data-i18n-alt="antiox.imgAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="photo-card__caption">
+              <span class="photo-card__text" data-i18n="antiox.imgCaption">Pruebas de laboratorio y modelos animales no equivalen a ensayos clínicos en humanos. La imagen es ilustrativa.</span>
+              <span class="photo-card__credit"><span data-i18n="intro.creditBy">Foto:</span> <a href="https://commons.wikimedia.org/wiki/File:AA09007.jpg" target="_blank" rel="noopener noreferrer">SozvezdieL</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:AA09007.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="evidence-ladder" aria-label="Qué se ha observado y qué falta por demostrar" data-i18n-aria-label="antiox.ladderAria">
+          <div class="ladder-step ladder-step--done">
+            <span class="ladder-step__status"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="antiox.ladder1Status">Observado</span></span>
+            <h3 class="ladder-step__title" data-i18n="antiox.ladder1Title">Laboratorio</h3>
+            <p class="ladder-step__text" data-i18n="antiox.ladder1Text">Más fenoles se asocian con mayor actividad antioxidante en pruebas in vitro [1].</p>
+          </div>
+          <span class="ladder-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+          <div class="ladder-step ladder-step--done">
+            <span class="ladder-step__status"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="antiox.ladder1Status">Observado</span></span>
+            <h3 class="ladder-step__title" data-i18n="antiox.ladder2Title">Modelos animales</h3>
+            <p class="ladder-step__text" data-i18n="antiox.ladder2Text">El aceite con más fenoles mejoró la capacidad antioxidante del suero en ratas [1].</p>
+          </div>
+          <span class="ladder-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+          <div class="ladder-step ladder-step--pending">
+            <span class="ladder-step__status"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="antiox.ladder3Status">No demostrado</span></span>
+            <h3 class="ladder-step__title" data-i18n="antiox.ladder3Title">Salud humana</h3>
+            <p class="ladder-step__text" data-i18n="antiox.ladder3Text">Beneficios clínicos concretos en humanos: la evidencia no es concluyente.</p>
+          </div>
+        </div>
+
+        <div class="stance-grid">
+          <article class="stance-card stance-card--evidencia">
+            <div class="stance-card__head">
+              <span class="stance-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+              <h3 class="stance-card__title" data-i18n="antiox.evTitle">Lo que sí se ha observado</h3>
+            </div>
+            <ul class="stance-list stance-list--check">
+              <li data-i18n="antiox.ev1">Los aceites con más fenoles muestran mayor actividad antioxidante en pruebas de laboratorio [1].</li>
+              <li data-i18n="antiox.ev2">En estudios con ratas, el aceite con más fenoles mejoró la capacidad antioxidante del suero [1].</li>
+              <li data-i18n="antiox.ev3">La testa del coco es muy rica en fenoles y su presencia aumenta el contenido fenólico del aceite, sobre todo en HECO [1].</li>
+            </ul>
+          </article>
+          <article class="stance-card stance-card--nuance">
+            <div class="stance-card__head">
+              <span class="stance-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-scale"></use></svg></span>
+              <h3 class="stance-card__title" data-i18n="antiox.noTitle">Lo que no está demostrado</h3>
+            </div>
+            <ul class="stance-list stance-list--dash">
+              <li data-i18n="antiox.no1">Que más antioxidantes en el aceite se traduzcan automáticamente en beneficios clínicos concretos en humanos: menos enfermedades, más longevidad o mejor salud cardiovascular. Eso no está probado de forma concluyente.</li>
+              <li data-i18n="antiox.no2">Que el aceite de coco sea «medicina». No lo es.</li>
+            </ul>
+          </article>
+          <article class="stance-card stance-card--propaganda">
+            <div class="stance-card__head">
+              <span class="stance-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+              <h3 class="stance-card__title" data-i18n="antiox.propTitle">El salto propagandístico</h3>
+            </div>
+            <p class="stance-card__lead" data-i18n="antiox.prop1">La cadena «más antioxidantes → más salud → compra este aceite» es una inferencia plausible, pero no una demostración.</p>
+            <p class="stance-card__lead" data-i18n="antiox.prop2">Es el clásico salto de «in vitro» a «milagro».</p>
+          </article>
+        </div>
+
+        <p class="statement-banner">
+          <svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg>
+          <span data-i18n="antiox.banner">El aceite de coco es un alimento, no un medicamento.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 07 FUENTES Y PROPAGANDA ===================== -->
+    <section class="section section--dark section--fuentes" id="fuentes" aria-labelledby="fuentes-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__left">
+            <p class="kicker kicker--light"><span class="kicker__num">07</span><span data-i18n="fuentes.kicker">Fuentes y propaganda</span></p>
+            <h2 class="section-title" id="fuentes-title" data-i18n="fuentes.title">¿Quién te está hablando?</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead lead--light" data-i18n="fuentes.lead">Mucha información sobre el aceite de coco viene de sitios y fundaciones que lo promueven activamente. No significa que todo lo que dicen sea falso, pero sí que tienen un sesgo de interés.</p>
+          </div>
+        </header>
+
+        <div class="sources-top">
+          <div class="sources-copy">
+            <h3 class="subtitle subtitle--light" data-i18n="fuentes.h3">Cómo leer un documento promocional</h3>
+            <p class="prose prose--light" data-i18n="fuentes.p1">Un documento de ese tipo puede citar estudios reales —y de hecho lo hace—, pero también tiende a:</p>
+            <ul class="redflag-list">
+              <li>
+                <span class="redflag-list__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+                <span data-i18n="fuentes.flag1">Omitir los riesgos del calentamiento prolongado.</span>
+              </li>
+              <li>
+                <span class="redflag-list__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+                <span data-i18n="fuentes.flag2">Minimizar el refinado RBD sin matices.</span>
+              </li>
+              <li>
+                <span class="redflag-list__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+                <span data-i18n="fuentes.flag3">Presentar como consenso lo que es una interpretación.</span>
+              </li>
+              <li>
+                <span class="redflag-list__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+                <span data-i18n="fuentes.flag4">Usar términos ambiguos («virgen», «extra virgen», «crudo») sin definirlos con rigor.</span>
+              </li>
+            </ul>
+
+            <div class="question-row" aria-label="Tres preguntas para leer con criterio" data-i18n-aria-label="fuentes.questionsAria">
+              <div class="question-card">
+                <span class="question-card__num">01</span>
+                <p class="question-card__text" data-i18n="fuentes.q1">¿Quién escribe esto?</p>
+              </div>
+              <div class="question-card">
+                <span class="question-card__num">02</span>
+                <p class="question-card__text" data-i18n="fuentes.q2">¿Qué vende?</p>
+              </div>
+              <div class="question-card">
+                <span class="question-card__num">03</span>
+                <p class="question-card__text" data-i18n="fuentes.q3">¿Qué omite?</p>
+              </div>
+            </div>
+
+            <p class="prose prose--light" data-i18n="fuentes.p2">Leer críticamente es distinguir entre un estudio que compara CECO con HECO [1] y otro que evalúa la estabilidad térmica de aceites artesanales frente a uno comercial [2]. No son lo mismo, y citarlos como si probaran exactamente lo mismo sería otro tipo de propaganda.</p>
           </div>
 
-          <div class="table-card">
-            <div class="table-wrap" role="region" aria-label="Tabla 6. Índice de peróxidos durante calentamiento" tabindex="0">
-              <table>
-                <caption>Tabla 6. Índice de peróxidos durante calentamiento</caption>
+          <div class="sources-chart">
+            <figure class="chart-card" id="grafica-5" data-chart-figure="c5" aria-labelledby="chart-5-title">
+              <div class="chart-card__head">
+                <p class="fig-label"><span data-i18n="charts.figure">Gráfica</span> <span>5</span></p>
+                <h3 class="chart-title" id="chart-5-title" data-i18n="charts.c5.title">Actividad antioxidante según estudio citado en [3]</h3>
+              </div>
+              <p class="chart-desc" id="chart-5-desc" data-i18n="charts.c5.desc">Barras de rango sobre una escala de 0 a 100 %: HEVCO 80–87 %, CEVCO 65–70 %, CCO 35–45 %.</p>
+              <div class="chart-stage" data-chart-stage="c5">
+                <canvas id="chart-5" role="img" aria-label="Gráfica de barras de rango: HEVCO 80 a 87 %, CEVCO 65 a 70 %, CCO 35 a 45 %. Dato divulgativo citado en [3], no es un ensayo clínico." data-i18n-aria-label="charts.c5.aria" aria-describedby="chart-5-desc"></canvas>
+              </div>
+              <div class="chart-fallback" data-chart-fallback="c5" role="region" aria-label="Tabla alternativa de la gráfica 5">
+                <table class="fallback-table"><caption>Tabla alternativa · Gráfica 5. Actividad antioxidante (%)</caption><thead><tr><th scope="col">Grupo</th><th scope="col">Rango mínimo–máximo (%)</th></tr></thead><tbody><tr><th scope="row">HEVCO</th><td>80–87</td></tr><tr><th scope="row">CEVCO</th><td>65–70</td></tr><tr><th scope="row">CCO</th><td>35–45</td></tr></tbody><tfoot><tr><td colspan="2">Dato divulgativo citado en [3]; no es un ensayo clínico. HEVCO: virgen extraído en caliente; CEVCO: virgen extraído en frío; CCO: refinado convencional.</td></tr></tfoot></table>
+              </div>
+              <p class="chart-note" data-i18n="charts.c5.note">Dato divulgativo; no es ensayo clínico. Usar con cautela. Fuente [3].</p>
+              <dl class="chart-key">
+                <div><dt>HEVCO</dt><dd data-i18n="charts.c5.keyHevco">aceite de coco virgen extraído en caliente</dd></div>
+                <div><dt>CEVCO</dt><dd data-i18n="charts.c5.keyCevco">aceite de coco virgen extraído en frío</dd></div>
+                <div><dt>CCO</dt><dd data-i18n="charts.c5.keyCco">aceite de coco refinado convencional</dd></div>
+              </dl>
+            </figure>
+            <p class="chart-caveat" data-i18n="fuentes.chartCaveat">La gráfica 5 es ilustrativa: muestra rangos mín–máx citados por el documento divulgativo [3]. No se usa aquí para afirmar beneficios para la salud.</p>
+          </div>
+        </div>
+
+        <div class="source-map" aria-label="Para qué sirve cada fuente" data-i18n-aria-label="fuentes.mapAria">
+          <article class="source-map__card">
+            <div class="source-map__top">
+              <span class="source-map__num">[1]</span>
+              <span class="tag tag--evidencia" data-i18n="fuentes.map1Tag">Fuente directa</span>
+            </div>
+            <h3 class="source-map__title" data-i18n="fuentes.map1Title">Comparación CECO vs HECO</h3>
+            <p class="source-map__text" data-i18n="fuentes.map1Text">Base de las gráficas 1 y 2 y de las tablas 1, 2 y 3. Es la fuente directa para comparar la extracción en frío con la extracción en caliente.</p>
+          </article>
+          <article class="source-map__card">
+            <div class="source-map__top">
+              <span class="source-map__num">[2]</span>
+              <span class="tag tag--gold" data-i18n="fuentes.map2Tag">Evidencia complementaria</span>
+            </div>
+            <h3 class="source-map__title" data-i18n="fuentes.map2Title">Estabilidad térmica</h3>
+            <p class="source-map__text" data-i18n="fuentes.map2Text">Base de las gráficas 3 y 4 y de las tablas 4, 5 y 6. Evalúa aceites ya elaborados y aceites artesanales; no compara CECO con HECO.</p>
+          </article>
+          <article class="source-map__card source-map__card--warn">
+            <div class="source-map__top">
+              <span class="source-map__num">[3]</span>
+              <span class="tag tag--propaganda" data-i18n="fuentes.map3Tag">Divulgación con sesgo</span>
+            </div>
+            <h3 class="source-map__title" data-i18n="fuentes.map3Title">Tipos de mercado y mitos</h3>
+            <p class="source-map__text" data-i18n="fuentes.map3Text">Base de la tabla 7, del ranking de la tabla 8 y de la gráfica 5, usados como ilustración. No se emplea como evidencia clínica.</p>
+          </article>
+        </div>
+
+        <div class="ranking-block" id="ranking" aria-labelledby="ranking-title">
+          <div class="ranking-head">
+            <p class="mini-label mini-label--gold" data-i18n="fuentes.rankLabel">Ranking del documento [3]</p>
+            <h3 class="subtitle subtitle--light" id="ranking-title" data-i18n="fuentes.rankTitle">Los siete tipos de aceite, del puesto N.º 1 al 7</h3>
+            <p class="prose prose--light" data-i18n="fuentes.rankIntro">La imagen de CoconutOil.com [3] puntúa de 0 a 10 siete tipos de aceite de coco. Aquí se convierte en una tabla vertical jerárquica con el mejor en el puesto N.º 1, ordenada según las variables que lo definen: forma de extracción, calor, refinado y conservación del ácido láurico.</p>
+          </div>
+
+          <div class="table-card table-card--on-dark ranking-card">
+            <div class="table-scroll" role="region" aria-label="Tabla 8: ranking de tipos de aceite según [3]" data-i18n-aria-label="fuentes.rankAria" tabindex="0">
+              <table class="data-table data-table--ranking">
+                <caption data-i18n="fuentes.rankCaption">Tabla 8. Ranking de tipos de aceite de coco según CoconutOil.com [3]</caption>
                 <thead>
                   <tr>
-                    <th scope="col">Aceite</th>
-                    <th scope="col" class="num">Rango IP (meq O₂/kg)</th>
+                    <th scope="col" class="num" data-i18n="fuentes.rankThPuesto">Puesto</th>
+                    <th scope="col" data-i18n="fuentes.rankThTipo">Tipo de aceite</th>
+                    <th scope="col" class="num" data-i18n="fuentes.rankThPuntos">Puntos (0–10)</th>
+                    <th scope="col" data-i18n="fuentes.rankThVeredicto">Veredicto de [3]</th>
+                    <th scope="col" data-i18n="fuentes.rankThProceso">Forma de extracción / proceso</th>
+                    <th scope="col" data-i18n="fuentes.rankThCalor">Calor</th>
+                    <th scope="col" data-i18n="fuentes.rankThRefinado">Refinado</th>
+                    <th scope="col" data-i18n="fuentes.rankThLaurico">Ácido láurico</th>
+                    <th scope="col" data-i18n="fuentes.rankThCritica">Lectura crítica</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">AVCC</th><td class="num">1.98–3.98</td></tr>
-                  <tr><th scope="row">AVCHM</th><td class="num">2.00–11.95</td></tr>
-                  <tr><th scope="row">AVCAP</th><td class="num">1.99–8.00</td></tr>
+                  <tr class="row--top">
+                    <td class="num rank-cell"><span class="rank-badge">1</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r1Tipo">Virgen fermentado por molienda húmeda y sometido al calor</th>
+                    <td class="num"><strong>10</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r1Veredicto">«El mejor»</td>
+                    <td data-i18n="fuentes.rank.r1Proceso">Molienda húmeda: la leche de coco se fermenta de un día para otro y la capa de aceite se calienta en sartén y se filtra.</td>
+                    <td data-i18n="fuentes.rank.r1Calor">Sí, controlado</td>
+                    <td data-i18n="fuentes.rank.r1Refinado">No</td>
+                    <td data-i18n="fuentes.rank.r1Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r1Critica">El calor durante la extracción tiene respaldo [1], pero el 10 es la puntuación del documento [3], no un resultado clínico.</td>
+                  </tr>
+                  <tr>
+                    <td class="num rank-cell"><span class="rank-badge">2</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r2Tipo">Virgen de molienda húmeda sin calor</th>
+                    <td class="num"><strong>9</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r2Veredicto">«Excelente»</td>
+                    <td data-i18n="fuentes.rank.r2Proceso">Molienda húmeda desde coco fresco: el aceite se separa de la leche de coco sin aplicar calor (por ejemplo, por centrifugación, refrigeración o fermentación sin calentamiento).</td>
+                    <td data-i18n="fuentes.rank.r2Calor">No</td>
+                    <td data-i18n="fuentes.rank.r2Refinado">No</td>
+                    <td data-i18n="fuentes.rank.r2Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r2Critica">El adjetivo «sin calor» suena mejor, pero [1] encontró menos fenoles en el aceite extraído en frío (CECO) que en el extraído en caliente (HECO).</td>
+                  </tr>
+                  <tr>
+                    <td class="num rank-cell"><span class="rank-badge">3</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r3Tipo">Virgen frescamente prensado</th>
+                    <td class="num"><strong>8</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r3Veredicto">«Muy bueno»</td>
+                    <td data-i18n="fuentes.rank.r3Proceso">Prensado de pulpa de coco (a menudo deshidratada), sin refinado químico; según [3], es uno de los vírgenes más comunes en tiendas e internet.</td>
+                    <td data-i18n="fuentes.rank.r3Calor">No añadido</td>
+                    <td data-i18n="fuentes.rank.r3Refinado">No</td>
+                    <td data-i18n="fuentes.rank.r3Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r3Critica">Mejor que un RBD según [3], pero «virgen» no tiene certificación única: conviene comprobar si parte de coco fresco o de copra y si hubo calor.</td>
+                  </tr>
+                  <tr>
+                    <td class="num rank-cell"><span class="rank-badge">4</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r4Tipo">Físicamente refinado</th>
+                    <td class="num"><strong>6</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r4Veredicto">«Bueno»</td>
+                    <td data-i18n="fuentes.rank.r4Proceso">Prensado por expulsor y refinado físico de la copra (sin solventes como el hexano), según [3].</td>
+                    <td data-i18n="fuentes.rank.r4Calor">Sí, en el refinado</td>
+                    <td data-i18n="fuentes.rank.r4Refinado">Físico</td>
+                    <td data-i18n="fuentes.rank.r4Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r4Critica">[3] lo considera más «limpio» que el refinado químico; el refinado no cambia el perfil de ácidos grasos, pero reduce los antioxidantes naturales.</td>
+                  </tr>
+                  <tr>
+                    <td class="num rank-cell"><span class="rank-badge">5</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r5Tipo">Refinado con extractos de solventes</th>
+                    <td class="num"><strong>4</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r5Veredicto">«Posible residuo químico»</td>
+                    <td data-i18n="fuentes.rank.r5Proceso">Refinado químico de copra con solventes como el hexano; [3] señala que el «aceite de coco» genérico suele pertenecer a este grupo.</td>
+                    <td data-i18n="fuentes.rank.r5Calor">Sí, en el refinado</td>
+                    <td data-i18n="fuentes.rank.r5Refinado">Químico (hexano)</td>
+                    <td data-i18n="fuentes.rank.r5Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r5Critica">El «posible residuo» es una advertencia de [3], no un riesgo demostrado; el aceite refinado no es peligroso por ser refinado, pero pierde antioxidantes. Si quieres evitarlo, busca refinado sin solventes.</td>
+                  </tr>
+                  <tr class="row--low">
+                    <td class="num rank-cell"><span class="rank-badge">6</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r6Tipo">Líquido (fraccionado / MCT)</th>
+                    <td class="num"><strong>1</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r6Veredicto">«No contiene ácido láurico»</td>
+                    <td data-i18n="fuentes.rank.r6Proceso">Aceite fraccionado y refinado al que se le quita el ácido láurico; se comercializó desde 2013 como «líquido incluso en el refrigerador» [3].</td>
+                    <td data-i18n="fuentes.rank.r6Calor">No aplica</td>
+                    <td data-i18n="fuentes.rank.r6Refinado">Sí, fraccionado</td>
+                    <td data-i18n="fuentes.rank.r6Laurico">No</td>
+                    <td data-i18n="fuentes.rank.r6Critica">Que no se solidifique no lo hace mejor: es un subproducto de la industria del ácido láurico y le falta el componente más característico del aceite de coco completo [3].</td>
+                  </tr>
+                  <tr class="row--danger">
+                    <td class="num rank-cell"><span class="rank-badge">7</span></td>
+                    <th scope="row" data-i18n="fuentes.rank.r7Tipo">Hidrogenado</th>
+                    <td class="num"><strong>0</strong></td>
+                    <td class="rank-verdict" data-i18n="fuentes.rank.r7Veredicto">«Evitar»</td>
+                    <td data-i18n="fuentes.rank.r7Proceso">Se hidrogena el aceite refinado para que siga sólido a temperaturas altas, por ejemplo en repostería industrial [3].</td>
+                    <td data-i18n="fuentes.rank.r7Calor">Sí, hidrogenación</td>
+                    <td data-i18n="fuentes.rank.r7Refinado">Sí, hidrogenado</td>
+                    <td data-i18n="fuentes.rank.r7Laurico">Sí</td>
+                    <td data-i18n="fuentes.rank.r7Critica">La hidrogenación genera grasas trans, asociadas con mayor riesgo cardiovascular. Es el único caso con una advertencia sanitaria sólida.</td>
+                  </tr>
                 </tbody>
-                <tfoot>
-                  <tr><td colspan="2">Fuente: [2]. Límite Codex para aceites vírgenes: 15 meq O₂/kg.</td></tr>
-                </tfoot>
               </table>
             </div>
+            <p class="table-note" data-i18n="fuentes.rankNote">Puntuación, veredictos y proceso: documento promocional [3]. El orden, las variables y la lectura crítica son de este ensayo. Esta tabla no es evidencia clínica ni una recomendación médica.</p>
           </div>
         </div>
-
-        <p class="section-note"><strong>Limitación:</strong> [2] es evidencia complementaria sobre estabilidad térmica. No compara CECO con HECO y no debe citarse como si lo hiciera.</p>
       </div>
     </section>
 
-    <section class="section section--white" id="antioxidantes" aria-labelledby="antioxidantes-title">
-      <div class="wrap">
+    <!-- ===================== 08 RECOMENDACIONES ===================== -->
+    <section class="section section--reco" id="recomendaciones" aria-labelledby="reco-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">06 · Antioxidantes</p>
-          <h2 id="antioxidantes-title">¿Qué son y qué no está demostrado?</h2>
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">08</span><span data-i18n="reco.kicker">Recomendaciones prácticas</span></p>
+            <h2 class="section-title" id="reco-title" data-i18n="reco.title">Ocho decisiones que sí se sostienen</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="reco.lead">Si quieres elegir un aceite de coco con criterio, esto es lo que se sostiene con la evidencia disponible. Sin extremismos y sin milagros.</p>
+          </div>
         </header>
-        <p class="section-lead">Los compuestos fenólicos son moléculas con grupos hidroxilo unidos a un anillo aromático. Suena técnico, pero la idea es simple: son sustancias que neutralizan radicales libres, esas moléculas inestables que dañan células, lípidos y ADN.</p>
 
-        <div class="split">
-          <div class="prose">
-            <h3>Lo que se ha identificado</h3>
-            <p>En el aceite de coco se han identificado varios compuestos fenólicos: ácido gálico, catequina, epigalocatequina, ácido siríngico y ácido ferúlico, entre otros [1].</p>
-            <p>El asunto importante no es solo «tener antioxidantes», sino <strong>cuántos, en qué condiciones y con qué efecto medido</strong>.</p>
-            <ul class="chip-list" aria-label="Compuestos fenólicos identificados">
-              <li>Ácido gálico</li>
-              <li>Catequina</li>
-              <li>Epigalocatequina</li>
-              <li>Ácido siríngico</li>
-              <li>Ácido ferúlico</li>
-            </ul>
-          </div>
-          <figure class="figure-card figure-card--tall">
-            <img src="assets/img/lab-antioxidantes.jpg" width="683" height="1024" alt="Tubos de vidrio con líquidos de colores en un laboratorio de química." loading="lazy" decoding="async">
-            <figcaption><strong>Pruebas de laboratorio.</strong> Los ensayos antioxidantes miden actividad, no resultados clínicos. Foto: Horia Varlan · CC BY 2.0.</figcaption>
-          </figure>
-        </div>
-
-        <div class="evidence-ladder">
-          <h3 id="escalera-title">La escalera de la evidencia</h3>
-          <p>La frase «más antioxidantes → más salud» salta varios peldaños. Esto es lo que el estudio [1] permite afirmar en cada nivel:</p>
-          <ol class="ladder">
-            <li>
-              <span class="ladder__level">Laboratorio (<em>in vitro</em>)</span>
-              <span class="ladder__status ladder__status--yes">Sí</span>
-              <p>Los aceites con más fenoles muestran mayor actividad antioxidante en pruebas de laboratorio, como DPPH y desoxirribosa [1].</p>
-            </li>
-            <li>
-              <span class="ladder__level">Animales (<em>in vivo</em>)</span>
-              <span class="ladder__status ladder__status--yes">Sí</span>
-              <p>En ratas, el aceite con más fenoles mejoró la capacidad antioxidante del suero [1].</p>
-            </li>
-            <li>
-              <span class="ladder__level">Personas (resultados clínicos)</span>
-              <span class="ladder__status ladder__status--no">No demostrado</span>
-              <p>Que más antioxidantes en el aceite se traduzcan en menos enfermedades, más longevidad o mejor salud cardiovascular no está probado de forma concluyente.</p>
-            </li>
-          </ol>
-        </div>
-
-        <div class="evidence-grid">
-          <article class="callout callout--evidence">
-            <h3>Lo que está demostrado</h3>
-            <ul class="check-list">
-              <li>Los aceites con más fenoles muestran mayor actividad antioxidante en pruebas de laboratorio [1].</li>
-              <li>En estudios con ratas, el aceite con más fenoles mejoró la capacidad antioxidante del suero [1].</li>
-              <li>La testa del coco es muy rica en fenoles y su presencia aumenta el contenido fenólico del aceite, sobre todo en HECO [1].</li>
-            </ul>
-          </article>
-          <article class="callout callout--warning">
-            <h3>Lo que no está demostrado</h3>
-            <ul class="check-list">
-              <li>Que más antioxidantes en el aceite se traduzcan automáticamente en beneficios clínicos concretos en humanos.</li>
-              <li>Que el aceite de coco sea «medicina». No lo es.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="propaganda-block">
-          <h3>Lo propagandístico</h3>
-          <p><span class="tag tag--propaganda">Propaganda</span> La cadena «más antioxidantes → más salud → compra este aceite» es una inferencia plausible, pero no una demostración. Es el clásico salto de «in vitro» a «milagro».</p>
-        </div>
-
-        <p class="section-note"><strong>Limitación:</strong> el estudio [1] incluye ensayos <em>in vitro</em> y un ensayo <em>in vivo</em> en ratas. No es un ensayo clínico en humanos.</p>
-      </div>
-    </section>
-
-    <section class="section section--cream" id="fuentes" aria-labelledby="fuentes-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="section-kicker">07 · Fuentes y propaganda</p>
-          <h2 id="fuentes-title">¿Quién te está hablando?</h2>
-        </header>
-        <p class="section-lead">Mucha información sobre el aceite de coco viene de sitios y fundaciones que lo promueven activamente. No significa que todo lo que dicen sea falso, pero sí que tienen un sesgo de interés.</p>
-
-        <div class="split">
-          <div class="prose">
-            <h3>Cómo leer un documento promocional</h3>
-            <p>Un documento de ese tipo puede citar estudios reales —y de hecho lo hace—, pero también tiende a omitir riesgos, minimizar el refinado sin matices, presentar como consenso lo que es una interpretación y usar términos ambiguos sin definirlos con rigor.</p>
-            <p>Leer críticamente significa preguntarse quién escribe, qué vende y qué omite. Y, sobre todo, distinguir entre un estudio que compara CECO con HECO [1] y otro que evalúa estabilidad térmica de aceites artesanales frente a uno comercial [2]. No son lo mismo, y citarlos como si probaran exactamente lo mismo sería otro tipo de propaganda.</p>
-          </div>
-          <div class="reader-card">
-            <p class="reader-card__kicker">Semáforo de lectura</p>
-            <h3 id="cuatro-preguntas">Cuatro preguntas antes de creer</h3>
-            <ol class="checklist checklist--compact">
-              <li><strong>¿Quién escribe?</strong> ¿Es un sitio independiente, una empresa o una fundación que vende aceite?</li>
-              <li><strong>¿Qué vende?</strong> ¿Hay un producto, una marca o una categoría que se beneficie de la conclusión?</li>
-              <li><strong>¿Qué omite?</strong> ¿Habla de los riesgos del calor prolongado y de los límites de los estudios?</li>
-              <li><strong>¿Qué estudio cita y qué mide?</strong> ¿Es un ensayo clínico, un estudio en ratas o una prueba <em>in vitro</em>?</li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="source-balance">
-          <h3>Lo rescatable del documento divulgativo CoconutOil.com</h3>
-          <p>El documento [3] aporta una clasificación útil del mercado, aunque debe leerse con cautela por su sesgo promocional.</p>
-          <div class="balance-grid">
-            <article class="callout callout--evidence">
-              <h4>Lo que acierta o aporta</h4>
-              <ul class="check-list">
-                <li>Distingue refinado RBD, prensado por expulsor, hidrogenado, líquido/MCT, virgen y «extra virgen».</li>
-                <li>Recuerda que «extra virgen» no tiene definición regulada en aceite de coco.</li>
-                <li>Advierte que el aceite hidrogenado puede contener grasas trans.</li>
-                <li>Explica que el aceite líquido/MCT es fraccionado y carece de ácido láurico.</li>
-                <li>Describe la molienda húmeda desde leche de coco, incluyendo fermentación y calentamiento.</li>
-                <li>Cita estudios que asocian la molienda húmeda con calor controlado a más antioxidantes.</li>
-              </ul>
-            </article>
-            <article class="callout callout--warning">
-              <h4>Lo que omite o sesga</h4>
-              <ul class="check-list">
-                <li>No discute los riesgos del calentamiento prolongado del aceite ya elaborado.</li>
-                <li>No presenta ensayos clínicos en humanos.</li>
-                <li>Tiende a minimizar el refinado RBD sin matices.</li>
-                <li>Presenta como consenso lo que es una interpretación.</li>
-                <li>Usa términos ambiguos («virgen», «extra virgen», «crudo») sin definirlos con rigor.</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-
-        <div class="chart-grid">
-          <figure class="chart-card" id="grafica-5">
-            <div class="chart-card__head">
-              <h3>Actividad antioxidante citada por el documento divulgativo</h3>
-              <p class="chart-card__note">Dato divulgativo; no es un ensayo clínico. Usar con cautela. Fuente: [3].</p>
+        <ol class="reco-grid">
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">01</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r1Title">Evita el aceite hidrogenado.</h3>
+              <p class="reco-card__text" data-i18n="reco.r1Text">Es el único caso claro de riesgo por grasas trans.</p>
             </div>
-            <div class="chart-frame">
-              <div class="chart-canvas">
-                <canvas id="chart-actividad" role="img" aria-label="Gráfica de barras con rangos de actividad antioxidante: HEVCO 80 a 87 por ciento, CEVCO 65 a 70 por ciento y CCO 35 a 45 por ciento." aria-describedby="grafica-5-desc">HEVCO: 80–87 %. CEVCO: 65–70 %. CCO: 35–45 %.</canvas>
-              </div>
-              <p class="chart-fallback" hidden>No se pudo cargar la gráfica. Los datos están en la tabla inferior.</p>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">02</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r2Title">Si buscas antioxidantes, mira el método.</h3>
+              <p class="reco-card__text" data-i18n="reco.r2Text">Prefiere aceite de molienda húmeda extraído con calor controlado desde leche de coco, no necesariamente «prensado en frío» [1].</p>
             </div>
-            <details class="chart-data">
-              <summary>Ver datos de la gráfica 5 en tabla</summary>
-              <div class="table-wrap">
-                <table>
-                  <caption>Datos de la gráfica 5</caption>
-                  <thead><tr><th scope="col">Grupo</th><th scope="col" class="num">Actividad antioxidante (%)</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="row">HEVCO</th><td class="num">80–87</td></tr>
-                    <tr><th scope="row">CEVCO</th><td class="num">65–70</td></tr>
-                    <tr><th scope="row">CCO</th><td class="num">35–45</td></tr>
-                  </tbody>
-                  <tfoot>
-                    <tr><td colspan="2">Cifras citadas por [3]; no provienen de un ensayo clínico.</td></tr>
-                  </tfoot>
-                </table>
-              </div>
-            </details>
-            <figcaption id="grafica-5-desc">Actividad antioxidante reportada en un estudio citado por [3]. HEVCO = aceite de coco virgen extraído en caliente; CEVCO = extraído en frío; CCO = aceite refinado estándar. Es una cifra divulgativa: no es un ensayo clínico y no debe equipararse a los resultados de [1] o [2].</figcaption>
-          </figure>
-
-          <div class="callout callout--warning">
-            <h3>Un dato con etiqueta de cautela</h3>
-            <p>La gráfica 5 usa las cifras que el documento [3] atribuye a un estudio: HEVCO 80–87 %, CEVCO 65–70 % y CCO 35–45 % de actividad antioxidante. Los grupos son: aceite de coco virgen extraído en caliente (HEVCO), extraído en frío (CEVCO) y refinado estándar (CCO).</p>
-            <p>No es un ensayo clínico y no debe interpretarse como un resultado de salud humana. Se incluye para mostrar cómo un documento promocional puede usar estudios reales para construir una conclusión comercial.</p>
-          </div>
-        </div>
-
-        <p class="section-note"><strong>Limitación:</strong> [3] es un documento divulgativo con sesgo promocional. Se usa solo para describir tipos de mercado, mitos y cómo se presenta la información, no como evidencia clínica.</p>
-      </div>
-    </section>
-
-    <section class="section section--pale" id="recomendaciones" aria-labelledby="recomendaciones-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="section-kicker">08 · Recomendaciones</p>
-          <h2 id="recomendaciones-title">Elegir con criterio, sin extremismos</h2>
-        </header>
-        <p class="section-lead">Si quieres elegir un aceite de coco con criterio, esto es lo que se sostiene con la evidencia disponible.</p>
-
-        <ol class="recommendations">
-          <li><strong>Evita el aceite hidrogenado.</strong> Es el único caso claro de riesgo por grasas trans.</li>
-          <li><strong>Si buscas antioxidantes,</strong> prefiere aceite de molienda húmeda extraído con calor controlado desde leche de coco, no necesariamente «prensado en frío» [1].</li>
-          <li><strong>No pagues más por «extra virgen».</strong> Es marketing. Fíjate en el método de extracción, no en el adjetivo.</li>
-          <li><strong>Si compras refinado,</strong> elige uno sin solventes si te preocupa el tema.</li>
-          <li><strong>No uses el aceite líquido/MCT como sustituto del aceite de coco completo:</strong> le falta el ácido láurico.</li>
-          <li><strong>No calientes el aceite ya extraído durante mucho tiempo</strong> si quieres conservar sus antioxidantes [2]. Úsalo para cocinar a temperatura moderada, no para freír durante horas.</li>
-          <li><strong>Mantén la testa del coco</strong> si elaboras aceite artesanal: es la piel marrón fina que envuelve la pulpa blanca y aporta fenoles, aunque en cantidad moderada [1].</li>
-          <li><strong>No esperes milagros.</strong> El aceite de coco es un alimento, no un medicamento.</li>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">03</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r3Title">No pagues más por «extra virgen».</h3>
+              <p class="reco-card__text" data-i18n="reco.r3Text">Es marketing. Fíjate en el método de extracción, no en el adjetivo.</p>
+            </div>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">04</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r4Title">Si compras refinado, elige sin solventes.</h3>
+              <p class="reco-card__text" data-i18n="reco.r4Text">Si te preocupa el tema, busca aceites refinados sin solventes.</p>
+            </div>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">05</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r5Title">No uses el aceite líquido/MCT como sustituto.</h3>
+              <p class="reco-card__text" data-i18n="reco.r5Text">No es aceite de coco completo: le falta el ácido láurico.</p>
+            </div>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">06</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r6Title">No calientes el aceite ya extraído durante mucho tiempo.</h3>
+              <p class="reco-card__text" data-i18n="reco.r6Text">Si quieres conservar sus antioxidantes, úsalo para cocinar a temperatura moderada, no para freír durante horas [2].</p>
+            </div>
+          </li>
+          <li class="reco-card">
+            <span class="reco-card__num" aria-hidden="true">07</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r7Title">Mantén la testa si elaboras aceite artesanal.</h3>
+              <p class="reco-card__text" data-i18n="reco.r7Text">Es la piel marrón fina que envuelve la pulpa blanca y aporta fenoles, aunque en cantidad moderada [1].</p>
+            </div>
+          </li>
+          <li class="reco-card reco-card--final">
+            <span class="reco-card__num" aria-hidden="true">08</span>
+            <div class="reco-card__body">
+              <h3 class="reco-card__title" data-i18n="reco.r8Title">No esperes milagros.</h3>
+              <p class="reco-card__text" data-i18n="reco.r8Text">El aceite de coco es un alimento, no un medicamento.</p>
+            </div>
+          </li>
         </ol>
-
-        <p class="section-note"><strong>Nota:</strong> estas recomendaciones resumen la evidencia disponible en [1], [2] y [3]. No son indicaciones médicas ni sustituyen la valoración de un profesional de la salud.</p>
       </div>
     </section>
 
-    <section class="section section--dark" id="conclusion" aria-labelledby="conclusion-title">
-      <div class="wrap">
-        <header class="section-head section-head--light">
-          <p class="section-kicker section-kicker--light">09 · Conclusión</p>
-          <h2 id="conclusion-title">La brújula: qué se demostró, en qué condiciones y con qué límites</h2>
+    <!-- ===================== 09 CONCLUSIÓN ===================== -->
+    <section class="section section--conclusion" id="conclusion" aria-labelledby="conclusion-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__left">
+            <p class="kicker"><span class="kicker__num">09</span><span data-i18n="conclusion.kicker">Conclusión</span></p>
+            <h2 class="section-title" id="conclusion-title" data-i18n="conclusion.title">Elegir con criterio, no con fe</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead" data-i18n="conclusion.lead">El aceite de coco tiene cosas interesantes y cosas sobrevaloradas. La diferencia está en saber qué se ha demostrado, en qué condiciones y con qué límites.</p>
+          </div>
         </header>
-        <div class="conclusion-copy">
-          <p class="conclusion-lead">El aceite de coco tiene cosas interesantes y cosas sobrevaloradas. Lo interesante: su composición de ácidos grasos de cadena media, su estabilidad térmica y su contenido de fenoles, que depende mucho del método de extracción. Lo sobrevalorado: las etiquetas «extra virgen», «crudo» o «prensado en frío» como garantía de superioridad, y la idea de que más antioxidantes equivalen automáticamente a más salud.</p>
-          <p>La evidencia respalda que el aceite extraído en caliente desde la leche de coco (<strong>HECO</strong>) tiene más fenoles y mayor actividad antioxidante <em>in vitro</em> que el extraído en frío (<strong>CECO</strong>) [1]. También respalda que aceites artesanales obtenidos con calentamiento controlado de la pulpa pueden tener más fenoles y mejor estabilidad oxidativa que un aceite comercial [2]. Pero eso no lo convierte en un producto mágico ni invalida al aceite refinado.</p>
-          <p>Y, sobre todo, <strong>calentar la emulsión durante la extracción no es lo mismo que calentar el aceite terminado</strong>: lo primero puede favorecer los fenoles [1]; lo segundo los destruye [2].</p>
-          <blockquote class="conclusion-quote">
-            <p>Separar lo válido de la propaganda no es desconfiar de todo: es entender qué se ha demostrado, en qué condiciones y con qué límites. Con esa brújula, elegir aceite de coco deja de ser un acto de fe y se convierte en una decisión informada.</p>
+
+        <div class="conclusion-panel">
+          <svg class="conclusion-panel__mark" aria-hidden="true"><use href="#i-quote"></use></svg>
+          <div class="conclusion-panel__copy">
+            <p class="conclusion-panel__lead" data-i18n="conclusion.p1">El aceite de coco tiene cosas interesantes y cosas sobrevaloradas. Lo interesante: su composición de ácidos grasos de cadena media, su estabilidad térmica y su contenido de fenoles, que depende mucho del método de extracción. Lo sobrevalorado: las etiquetas «extra virgen», «crudo» o «prensado en frío» como garantía de superioridad, y la idea de que más antioxidantes equivalen automáticamente a más salud.</p>
+            <p class="conclusion-panel__text" data-i18n="conclusion.p2">La evidencia respalda que el aceite extraído en caliente desde la leche de coco (HECO) tiene más fenoles y mayor actividad antioxidante in vitro que el extraído en frío (CECO) [1]. También respalda que aceites artesanales obtenidos con calentamiento controlado de la pulpa pueden tener más fenoles y mejor estabilidad oxidativa que un aceite comercial [2]. Pero eso no lo convierte en un producto mágico ni invalida al aceite refinado.</p>
+            <p class="conclusion-panel__text" data-i18n="conclusion.p3">Y, sobre todo, calentar la emulsión durante la extracción no es lo mismo que calentar el aceite terminado: lo primero puede favorecer los fenoles [1]; lo segundo los destruye [2].</p>
+            <p class="conclusion-panel__text" data-i18n="conclusion.p4">Separar lo válido de la propaganda no es desconfiar de todo: es entender qué se ha demostrado, en qué condiciones y con qué límites. Con esa brújula, elegir aceite de coco deja de ser un acto de fe y se convierte en una decisión informada.</p>
+          </div>
+
+          <aside class="compass" aria-label="La brújula: dos calores distintos" data-i18n-aria-label="conclusion.compassAria">
+            <p class="mini-label mini-label--gold" data-i18n="conclusion.compassLabel">La brújula</p>
+            <div class="compass__item compass__item--good">
+              <span class="compass__icon" aria-hidden="true"><svg class="icon"><use href="#i-flame"></use></svg></span>
+              <div>
+                <h3 class="compass__title" data-i18n="conclusion.compass1Title">Calentar la emulsión durante la extracción</h3>
+                <p class="compass__text" data-i18n="conclusion.compass1Text">Puede favorecer los fenoles [1].</p>
+              </div>
+              <span class="compass__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up"></use></svg></span>
+            </div>
+            <div class="compass__item compass__item--bad">
+              <span class="compass__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+              <div>
+                <h3 class="compass__title" data-i18n="conclusion.compass2Title">Calentar el aceite ya terminado</h3>
+                <p class="compass__text" data-i18n="conclusion.compass2Text">Los degrada y oxida el aceite [2].</p>
+              </div>
+              <span class="compass__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-down"></use></svg></span>
+            </div>
+          </aside>
+
+          <blockquote class="conclusion-panel__quote">
+            <p data-i18n="conclusion.quote">Elegir bien no es un acto de fe: es una decisión informada.</p>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <section class="section section--cream" id="referencias" aria-labelledby="referencias-title">
-      <div class="wrap">
+    <!-- ===================== 10 REFERENCIAS Y NOTA METODOLÓGICA ===================== -->
+    <section class="section section--dark section--refs" id="referencias" aria-labelledby="refs-title">
+      <div class="container">
         <header class="section-head">
-          <p class="section-kicker">10 · Referencias</p>
-          <h2 id="referencias-title">Referencias y nota metodológica</h2>
+          <div class="section-head__left">
+            <p class="kicker kicker--light"><span class="kicker__num">10</span><span data-i18n="refs.kicker">Referencias y nota metodológica</span></p>
+            <h2 class="section-title" id="refs-title" data-i18n="refs.title">Las fuentes, sin letra pequeña</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="lead lead--light" data-i18n="refs.lead">Tres documentos con funciones distintas. Los estudios [1] y [2] sostienen los datos duros; el documento divulgativo [3] sirve para leer el mercado y sus mitos, no como prueba clínica.</p>
+          </div>
         </header>
 
-        <ol class="reference-list">
-          <li>
-            <span class="reference-number">[1]</span>
-            <div>
-              <p><strong>Seneviratne, K. N., Hapuarachchi, C. D., &amp; Ekanayake, S. (2009).</strong> <em>Comparison of the phenolic-dependent antioxidant properties of coconut oil extracted under cold and hot conditions.</em> <strong>Food Chemistry</strong>, 114, 1444–1449.</p>
-              <p><a href="https://www.sciencedirect.com/science/article/pii/S0308814608013745" target="_blank" rel="noopener noreferrer">https://www.sciencedirect.com/science/article/pii/S0308814608013745<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
-              <p class="reference-note">DOI: <a href="https://doi.org/10.1016/j.foodchem.2008.11.038" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.foodchem.2008.11.038<span class="sr-only"> (se abre en una pestaña nueva)</span></a>. Fuente directa para la comparación CECO vs HECO.</p>
+        <div class="refs-grid">
+          <article class="ref-card">
+            <div class="ref-card__top">
+              <span class="ref-card__num">[1]</span>
+              <span class="tag tag--evidencia" data-i18n="refs.r1Tag">Estudio primario</span>
             </div>
-          </li>
-          <li>
-            <span class="reference-number">[2]</span>
-            <div>
-              <p><strong>Elodio-Policarpo, F., Peñaloza-Herrera, B., Maldonado-Astudillo, Y. I., Jiménez-Hernández, J., Flores-Casamayor, V., Arámbula-Villa, G., &amp; Salazar, R. (2019).</strong> <em>Estabilidad térmica de aceite virgen de coco obtenido de dos cultivares crecidos en Guerrero, México.</em> <strong>Rev. Fitotec. Mex.</strong>, 42(2), 101–109.</p>
-              <p><a href="https://revfitotecnia.mx/index.php/RFM/article/view/28" target="_blank" rel="noopener noreferrer">https://revfitotecnia.mx/index.php/RFM/article/view/28<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
-              <p class="reference-note">DOI: <a href="https://doi.org/10.35196/rfm.2019.2.101-109" target="_blank" rel="noopener noreferrer">https://doi.org/10.35196/rfm.2019.2.101-109<span class="sr-only"> (se abre en una pestaña nueva)</span></a>. Evidencia complementaria sobre estabilidad térmica y efecto del calentamiento en aceites ya elaborados; no debe citarse como si comparara directamente CECO vs HECO.</p>
+            <h3 class="ref-card__title" data-i18n="refs.r1Title">Seneviratne, Hapuarachchi y Ekanayake (2009)</h3>
+            <p class="ref-card__text" data-i18n="refs.r1Text">Compara aceite de coco extraído en frío (CECO) y en caliente (HECO) desde leche de coco: fenoles totales, componentes del endospermo y capacidad antioxidante in vitro y en ratas.</p>
+            <p class="ref-card__citation"><em>Food Chemistry</em>, 114, 1444–1449.</p>
+            <div class="ref-card__links">
+              <a class="ref-card__link" href="https://www.sciencedirect.com/science/article/pii/S0308814608013745" target="_blank" rel="noopener noreferrer">
+                <span>sciencedirect.com/science/article/pii/S0308814608013745</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+              <a class="ref-card__link" href="https://doi.org/10.1016/j.foodchem.2008.11.038" target="_blank" rel="noopener noreferrer">
+                <span>doi.org/10.1016/j.foodchem.2008.11.038</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
             </div>
-          </li>
-          <li>
-            <span class="reference-number">[3]</span>
-            <div>
-              <p><strong>CoconutOil.com. (2014).</strong> <em>¿Qué tipo de aceite de coco es el mejor? ¿Cómo escoger el aceite de coco?</em></p>
-              <p><a href="https://coconutoil.com/que-tipo-de-aceite-de-coco-es-el-mejor-como-escoger-el-aceite-de-coco/" target="_blank" rel="noopener noreferrer">https://coconutoil.com/que-tipo-de-aceite-de-coco-es-el-mejor-como-escoger-el-aceite-de-coco/<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
-              <p class="reference-note">Documento divulgativo con sesgo promocional; se usa solo para describir tipos de mercado y mitos, no como evidencia clínica.</p>
-            </div>
-          </li>
-        </ol>
+          </article>
 
-        <div class="method-note">
-          <h3>Nota metodológica</h3>
-          <ul>
-            <li>Esta landing resume el ensayo homónimo. Las cifras de las tablas 1 a 6 y de las gráficas 1 a 4 provienen de [1] y [2], según los datos recogidos para esta landing.</li>
-            <li>La gráfica 5 usa las cifras que el documento divulgativo [3] atribuye a un estudio; se incluye con advertencia y no debe confundirse con los resultados de [1] o [2].</li>
-            <li>Los valores numéricos se presentan como medias ± desviación estándar cuando la fuente lo indica. «nd» significa no detectado.</li>
-            <li>No se generaron datos nuevos ni se realizaron ensayos clínicos para esta página. El aceite de coco es un alimento, no un medicamento.</li>
-            <li>El contenido es divulgativo y no sustituye el consejo de un profesional de la salud.</li>
-          </ul>
+          <article class="ref-card">
+            <div class="ref-card__top">
+              <span class="ref-card__num">[2]</span>
+              <span class="tag tag--evidencia" data-i18n="refs.r2Tag">Estudio primario</span>
+            </div>
+            <h3 class="ref-card__title" data-i18n="refs.r2Title">Elodio-Policarpo y colaboradores (2019)</h3>
+            <p class="ref-card__text" data-i18n="refs.r2Text">Evalúa aceites artesanales de dos variedades de coco frente a un aceite comercial: fenoles, flavonoides, perfil de ácidos grasos e índice de peróxidos bajo calentamiento prolongado.</p>
+            <p class="ref-card__citation"><em>Revista Fitotecnia Mexicana</em>, 42(2), 101–109.</p>
+            <div class="ref-card__links">
+              <a class="ref-card__link" href="https://revfitotecnia.mx/index.php/RFM/article/view/28" target="_blank" rel="noopener noreferrer">
+                <span>revfitotecnia.mx/index.php/RFM/article/view/28</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+              <a class="ref-card__link" href="https://doi.org/10.35196/rfm.2019.2.101-109" target="_blank" rel="noopener noreferrer">
+                <span>doi.org/10.35196/rfm.2019.2.101-109</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="ref-card ref-card--warn">
+            <div class="ref-card__top">
+              <span class="ref-card__num">[3]</span>
+              <span class="tag tag--propaganda" data-i18n="refs.r3Tag">Divulgación con sesgo</span>
+            </div>
+            <h3 class="ref-card__title" data-i18n="refs.r3Title">CoconutOil.com (2014)</h3>
+            <p class="ref-card__text" data-i18n="refs.r3Text">Documento promocional sobre tipos de aceite de coco, etiquetas y mitos. Se cita solo para describir el mercado y la gráfica 5; no se usa como evidencia clínica.</p>
+            <p class="ref-card__citation" data-i18n="refs.r3Citation">«¿Qué tipo de aceite de coco es el mejor? ¿Cómo escoger el aceite de coco?»</p>
+            <a class="ref-card__link" href="https://coconutoil.com/que-tipo-de-aceite-de-coco-es-el-mejor-como-escoger-el-aceite-de-coco/" target="_blank" rel="noopener noreferrer">
+              <span>coconutoil.com</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
         </div>
+
+        <aside class="method-note" aria-labelledby="method-title">
+          <div class="method-note__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></div>
+          <div>
+            <h3 class="method-note__title" id="method-title" data-i18n="refs.methodTitle">Nota metodológica</h3>
+            <p class="method-note__text" data-i18n="refs.methodText">Las cifras de las tablas y gráficas provienen de [1] y [2]. Las abreviaturas se mantienen tal como aparecen en las fuentes; cuando un dato no fue reportado se indica «no detectado», «nd» o se deja vacío, sin estimaciones. Las gráficas 1–4 usan datos de estudios primarios. La gráfica 5 reproduce rangos citados en [3] y se presenta como ilustración divulgativa, no como resultado de un ensayo clínico. Este ensayo no ofrece diagnóstico ni tratamiento.</p>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a class="brand brand--light" href="#inicio" aria-label="Coco con Ciencia, volver al inicio">
-          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-            <circle cx="24" cy="24" r="23" fill="#3E2A24"/>
-            <path d="M10 27c0-8.5 6.3-15 14-15s14 6.5 14 15c0 1.7-1.3 3-3 3H13c-1.7 0-3-1.3-3-3Z" fill="#FAF7F2"/>
-            <path d="M10 27c0 1.7 1.3 3 3 3h22c1.7 0 3-1.3 3-3" fill="none" stroke="#5D4037" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M25 12c2.8-4.2 7.6-5.6 11.6-4.2-3 .9-5 3.1-6.2 6.3" fill="#4CAF50"/>
-          </svg>
-          <span class="brand-text">Coco <span class="brand-accent">con</span> Ciencia</span>
-        </a>
-        <p>Divulgación sobre aceite de coco con lectura crítica de la evidencia.</p>
-        <p class="footer-author">Autor: <strong>Ing Avigail Avila B.</strong>, Educador, Investigador y Analista de IA Aplicada.</p>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44" width="44" height="44">
+              <circle cx="22" cy="25" r="15" fill="#8D6E63"/>
+              <circle cx="22" cy="25" r="11.5" fill="#FAF7F2"/>
+              <circle cx="18" cy="22" r="1.6" fill="#E6C15A"/>
+              <circle cx="26" cy="22" r="1.3" fill="#E6C15A"/>
+              <path d="M23 11c2.2-5.2 7.5-7.2 12.5-5.4-1.8 5.5-7 8-12.5 5.4Z" fill="#4CAF50"/>
+            </svg>
+          </span>
+          <div>
+            <p class="footer-brand__name" data-i18n="ui.brandName">Coco con Ciencia</p>
+            <p class="footer-brand__tag" data-i18n="footer.tagline">Ensayo visual sobre aceite de coco, evidencia y propaganda.</p>
+            <p class="footer-author"><span data-i18n="author.label">Autor:</span> <strong data-i18n="author.name">Ing Avigail Avila B.</strong>, <span data-i18n="author.role">Educador, Investigador y Analista de IA Aplicada.</span></p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Enlaces del pie de página" data-i18n-aria-label="footer.navAria">
+          <a href="#introduccion" data-i18n="nav.intro">Introducción</a>
+          <a href="#calor" data-i18n="nav.calor">El calor</a>
+          <a href="#testa" data-i18n="nav.testa">La testa</a>
+          <a href="#segundo-estudio" data-i18n="nav.estudio">Segundo estudio</a>
+          <a href="#fuentes" data-i18n="nav.fuentes">Fuentes</a>
+          <a href="#referencias" data-i18n="nav.refs">Referencias</a>
+        </nav>
       </div>
-      <div class="footer-disclaimer">
-        <h2 class="footer-title">Aviso importante</h2>
-        <p>Este contenido es divulgativo; no sustituye consejo médico.</p>
+
+      <div class="footer-disclaimer" role="note" aria-labelledby="footer-title">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <div>
+          <h2 class="footer-disclaimer__title" id="footer-title" data-i18n="footer.disclaimerTitle">Aviso importante</h2>
+          <p data-i18n="footer.disclaimer">Este contenido es divulgativo; no sustituye consejo médico. No es diagnóstico, tratamiento ni recomendación clínica individual. Si tienes dudas sobre tu alimentación o tu salud, consulta con un profesional sanitario.</p>
+        </div>
       </div>
-      <div class="footer-links">
-        <h2 class="footer-title">Explorar</h2>
-        <ul>
-          <li><a href="#tipos">Tipos de aceite</a></li>
-          <li><a href="#calor">Debate del calor</a></li>
-          <li><a href="#testa">Testa del coco</a></li>
-          <li><a href="#recomendaciones">Recomendaciones</a></li>
-          <li><a href="#referencias">Referencias y nota metodológica</a></li>
-        </ul>
+
+      <div class="footer-bottom">
+        <p class="footer-credits">
+          <span data-i18n="footer.credits">Textos divulgativos basados en las fuentes [1]–[3]. Imágenes de Wikimedia Commons con licencias indicadas en cada pie de foto y en el README del proyecto.</span>
+        </p>
+        <p class="footer-meta">
+          <span data-i18n="footer.meta">HTML, CSS y JavaScript sin paso de compilación · Chart.js 4.4.7 (MIT) · Tipografías Fraunces y Manrope (OFL)</span>
+        </p>
       </div>
-    </div>
-    <div class="wrap footer-bottom">
-      <p>Basado en el ensayo «Aceite de coco: cómo elegir con ciencia y no con propaganda» y en las fuentes [1]–[3].</p>
-      <p><a href="README.md">Créditos de imágenes y notas técnicas</a></p>
     </div>
   </footer>
+
+  <a class="back-to-top" id="back-to-top" href="#inicio" aria-label="Volver arriba" data-i18n-aria-label="ui.backToTop">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+    <span data-i18n="ui.backToTopShort">Arriba</span>
+  </a>
 </body>
 </html>

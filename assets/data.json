@@ -1,4 +1,14 @@
 {
+  "meta": {
+    "titulo": "Aceite de coco: cómo elegir con ciencia y no con propaganda",
+    "unidades": {
+      "fenoles_mg_kg": "mg/kg",
+      "fenoles_mg_100g": "mg eq AG/100 g",
+      "flavonoides_mg_100g": "mg eq catequina/100 g",
+      "porcentaje": "%",
+      "peroxidos": "meq O₂/kg"
+    }
+  },
   "fenoles_ceco_heco": { "CECO": 66, "HECO": 449 },
   "componentes": { "WK": 55, "CT": 3976, "CW": 130 },
   "mezclas": [
@@ -23,5 +33,17 @@
     { "grupo": "HEVCO", "min": 80, "max": 87 },
     { "grupo": "CEVCO", "min": 65, "max": 70 },
     { "grupo": "CCO", "min": 35, "max": 45 }
-  ]
+  ],
+  "perfil_acidos_grasos": [
+    { "acido": "laurico", "AVCC": 44.79, "AVCHM": 46.60, "AVCAP": 49.85 },
+    { "acido": "miristico", "AVCC": 19.08, "AVCHM": 19.25, "AVCAP": 18.12 },
+    { "acido": "oleico", "AVCC": 6.77, "AVCHM": 6.72, "AVCAP": 4.30 },
+    { "acido": "trans_oleico", "AVCC": 0.44, "AVCHM": null, "AVCAP": null }
+  ],
+  "indice_peroxidos": [
+    { "aceite": "AVCC", "min": 1.98, "max": 3.98 },
+    { "aceite": "AVCHM", "min": 2.00, "max": 11.95 },
+    { "aceite": "AVCAP", "min": 1.99, "max": 8.00 }
+  ],
+  "limite_codex_peroxidos": 15
 }

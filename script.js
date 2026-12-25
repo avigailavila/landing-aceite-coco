@@ -1059,7 +1059,7 @@
       return;
     }
 
-    var dataPromise = window.fetch('assets/data.json', { cache: 'no-cache' })
+    var dataPromise = window.fetch('assets/data.json?v=20261225b', { cache: 'no-cache' })
       .then(function (response) {
         if (!response.ok) {
           throw new Error('HTTP ' + response.status);

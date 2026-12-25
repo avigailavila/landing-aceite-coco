@@ -1783,8 +1783,25 @@ strong, b {
 .table-scroll {
   max-width: 100%;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   border-radius: var(--radio-sm);
   -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(46, 125, 50, 0.55) rgba(46, 42, 38, 0.08);
+}
+
+.table-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgba(46, 42, 38, 0.08);
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(46, 125, 50, 0.55);
 }
 
 .table-scroll:focus-visible {
@@ -1793,7 +1810,7 @@ strong, b {
 
 .data-table {
   width: 100%;
-  min-width: 540px;
+  min-width: 420px;
   font-size: 0.88rem;
   line-height: 1.5;
 }
@@ -1802,13 +1819,17 @@ strong, b {
   min-width: 360px;
 }
 
+.data-table--pair {
+  min-width: 280px;
+}
+
 .data-table--wide,
 .data-table--types {
-  min-width: 680px;
+  min-width: 640px;
 }
 
 .data-table--study {
-  min-width: 560px;
+  min-width: 320px;
 }
 
 .data-table caption {
@@ -1847,6 +1868,7 @@ strong, b {
 
 .data-table thead th.num {
   text-align: right;
+  white-space: normal;
 }
 
 .data-table tbody th,

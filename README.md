@@ -150,6 +150,22 @@ Notas:
 - **Chart.js 4.4.7**: copia local en `assets/vendor/chart.umd.min.js`, licencia
   MIT. No se carga nada desde CDN.
 
+## Rendimiento y caché
+
+- Imágenes WebP optimizadas y ajustadas al tamaño de visualización (≈ 450 KB en
+  total, frente a más de 1 MB antes): portada 900×1491, tarro 1000×666, copra
+  900×600, leche artesanal 820×1233, testa 900×675 y laboratorio 960×640.
+- La portada se precarga con `fetchpriority="high"`; el resto de imágenes usan
+  `loading="lazy"` y `decoding="async"`. Todas declaran `width` y `height` para
+  evitar saltos de maquetación.
+- Los recursos locales (CSS, JS, i18n, Chart.js, imágenes, favicon y `data.json`)
+  llevan el parámetro de versión `?v=20261225b`. Al publicar cambios, actualiza
+  ese valor en `index.html`, `script.js` y `styles.css` si cambian los recursos,
+  para evitar mezclas con copias antiguas en caché.
+- Las tablas se ajustan al ancho de su tarjeta en escritorio; en pantallas
+  estrechas se desplazan horizontalmente dentro de una región enfocable con
+  barra de desplazamiento visible.
+
 ## Fuentes del ensayo
 
 - **[1]** Seneviratne, K. N., Hapuarachchi, C. D. y Ekanayake, S. (2009).
